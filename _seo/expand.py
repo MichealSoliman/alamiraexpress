@@ -99,7 +99,9 @@ def add_faqs(s, faqs, path):
         if obj.get("@type") == "FAQPage":
             m = m2; break
     if m:
-        obj["mainEntity"] = [q for q in obj["mainEntity"] if q["name"] not in names] + new_q
+        # نُبقي في الـ Schema فقط الأسئلة الظاهرة فعلاً في الصفحة (مزامنة كاملة)
+        visible = {strip(x) for x in re.findall(r"<summary>(.*?)</summary>", s, re.S)}
+        obj["mainEntity"] = [q for q in obj["mainEntity"] if q["name"] not in names and q["name"] in visible] + new_q
         body = json.dumps(obj, ensure_ascii=False, indent=2)
         s = s[:m.start()] + '<script type="application/ld+json">\n' + "\n".join("  " + l for l in body.split("\n")) + "\n  </script>" + s[m.end():]
     else:
