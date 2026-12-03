@@ -129,3 +129,9 @@ PAGES = [
         [("/routes/jeddah-to-madinah/", "من جدة إلى المدينة المنورة"), ("/routes/jeddah-to-riyadh/", "من جدة إلى الرياض"), ("/routes/jeddah-to-hail/", "من جدة إلى حائل"), ("/services/dismantling-assembly/", "فك وتركيب الأثاث"), ("/services/dyna/", "دينا ولوري نقل عفش"), ("/blog/moving-checklist-jeddah/", "قائمة تجهيز نقل العفش")],
     ),
 ]
+
+
+# عناوين H1 تتضمن المدن التي يبحث عنها الناس فعلاً (Search Console)
+H1_OVERRIDE = {"routes/jeddah-to-qassim": "نقل عفش من جدة إلى القصيم وبريدة", "routes/jeddah-to-abha": "نقل عفش من جدة إلى أبها وخميس مشيط"}
+for _p in PAGES:
+    _p["h1"] = H1_OVERRIDE.get(_p["path"], _p["h1"])

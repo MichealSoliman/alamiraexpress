@@ -43,7 +43,7 @@ VILLA = ["majlis-villa-mughallaf", "qaat-villa-athath-mughallaf", "kanab-villa-m
 FLAT = ["athath-mughallaf-mamar-shaqqa", "kanab-shaqqa-mughallaf", "athath-shaqqa-jahiz-lil-naql", "ghurfat-nawm-mafkuka-mughallafa",
         "dolab-mafkuk-mughallaf", "taqm-kanab-mughallaf", "tawilat-sufra-mughallafa", "karasi-mughallafa", "sarir-mughallaf",
         "alwah-dolab-sarir-mughallafa"]
-VILLA_AREAS = ["al-shati", "al-mohammadiyah", "al-khalidiyah", "al-zahra", "al-basateen", "al-naeem", "obhur-al-shamaliyah",
+VILLA_AREAS = ["breiman", "umm-al-salam", "al-shati", "al-mohammadiyah", "al-khalidiyah", "al-zahra", "al-basateen", "al-naeem", "obhur-al-shamaliyah",
                "obhur-al-janubiyah", "al-sawari", "al-yaqout", "al-murjan", "al-nahdah", "al-harazat", "al-hamra", "al-sanabel", "al-samer"]
 
 PAGES = {
