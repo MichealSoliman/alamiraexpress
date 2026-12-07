@@ -2,11 +2,12 @@
 # صفحات الأحياء — محتوى فريد لكل حي. التفاصيل المحلية تحتاج مراجعة فريق الشركة.
 
 SERVICES = '''        <h2>خدمات نقل العفش والأثاث في حي {n}</h2>
+        <p>تقدم الأميرة إكسبريس، <a href="/">شركة نقل عفش بجدة</a>، كل خدماتها لسكان حي {n}:</p>
         <ul>
-          <li>نقل عفش وأثاث كامل من الفك حتى التركيب، ضمن <a href="/services/moving-furniture-jeddah/">خدمة نقل عفش بجدة</a>.</li>
-          <li><a href="/services/dismantling-assembly/">فك وتركيب الأثاث</a> بنجار متخصص.</li>
+          <li>نقل عفش وأثاث كامل من الفك حتى التركيب، ضمن خدمة <a href="/services/moving-furniture-jeddah/">نقل عفش داخل جدة</a>.</li>
+          <li><a href="/services/dismantling-assembly/">فك وتركيب العفش</a> بنجار متخصص.</li>
           <li><a href="/services/packing/">تغليف العفش</a> بالنايلون الفقاعي والكراتين والاسترتش.</li>
-          <li><a href="/services/storage/">تخزين مؤقت</a> في مستودعنا في جدة.</li>
+          <li><a href="/services/storage/">تخزين العفش</a> مؤقتاً في مستودعنا بجدة.</li>
           <li><a href="/services/dyna/">دينا نقل عفش</a> مغلقة أو لوري حسب حجم النقلة.</li>
         </ul>
         <p>تبدأ الأسعار من 250 ريال، ويتحدد السعر النهائي بعد المعاينة المجانية. اطلع على <a href="/prices/">أسعار نقل العفش بجدة</a> والعوامل التي تؤثر عليها.</p>'''
@@ -84,7 +85,7 @@ PAGES = [
         ],
         "ونخدم كذلك الأحياء القريبة من المحمدية، مثل النعيم، البساتين، النهضة، الشاطئ.",
         [("/areas/al-naeem/", "نقل عفش حي النعيم"), ("/areas/al-basateen/", "نقل عفش حي البساتين"), ("/areas/al-nahdah/", "نقل عفش حي النهضة"), ("/areas/al-murjan/", "نقل عفش حي المرجان"),
-         ("/services/dismantling-assembly/", "فك وتركيب عفش بجدة"), ("/services/dyna/", "دينا ولوري نقل عفش"), ("/blog/moving-fridge-washing-machine/", "دليل نقل الثلاجة والغسالة"), ("/prices/", "أسعار نقل العفش بجدة")],
+         ("/services/kitchen-dismantling/", "فك وتركيب مطابخ بجدة"), ("/services/dyna/", "دينا ولوري نقل عفش"), ("/blog/moving-fridge-washing-machine/", "دليل نقل الثلاجة والغسالة"), ("/prices/", "أسعار نقل العفش بجدة")],
     ),
     area(
         "al-khalidiyah", "الخالدية", "غرب جدة", "فك وتركيب وتغليف",
@@ -159,7 +160,7 @@ PAGES = [
         ],
         "ونخدم كذلك الأحياء القريبة من البوادي، مثل السلامة، الصفا، الربوة، الفيصلية.",
         [("/areas/al-salamah/", "نقل عفش حي السلامة"), ("/areas/al-safa/", "نقل عفش حي الصفا"), ("/areas/al-rabwah/", "نقل عفش حي الربوة"),
-         ("/services/cheap-furniture-moving/", "نقل عفش اقتصادي بجدة"), ("/services/dyna/", "دينا نقل عفش مغلقة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
+         ("/services/cheap-furniture-moving/", "ارخص نقل عفش بجدة"), ("/services/dyna/", "دينا نقل عفش مغلقة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
     ),
     area(
         "al-rabwah", "الربوة", "وسط جدة", "فك وتركيب وتغليف",
@@ -209,7 +210,7 @@ PAGES = [
         ],
         "ونخدم كذلك الأحياء القريبة من مشرفة، مثل الربوة، العزيزية، الصفا، الرحاب.",
         [("/areas/al-rabwah/", "نقل عفش حي الربوة"), ("/areas/al-aziziyah/", "نقل عفش حي العزيزية"), ("/areas/al-rehab/", "نقل عفش حي الرحاب"), ("/areas/al-jamiah/", "نقل عفش حي الجامعة"),
-         ("/services/dyna/", "دينا نقل عفش بجدة"), ("/services/cheap-furniture-moving/", "نقل عفش اقتصادي بجدة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
+         ("/services/dyna/", "دينا نقل عفش بجدة"), ("/services/cheap-furniture-moving/", "ارخص نقل عفش بجدة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
     ),
     area(
         "al-rehab", "الرحاب", "شرق جدة", "فك وتركيب وتغليف",
@@ -284,6 +285,6 @@ PAGES = [
         ],
         "ونخدم كذلك الأحياء القريبة من الأمير فواز، مثل السنابل، الحرازات، قويزة، الخمرة.",
         [("/areas/madain-al-fahd/", "نقل عفش حي مدائن الفهد"), ("/areas/al-sanabel/", "نقل عفش حي السنابل"), ("/areas/al-naseem/", "نقل عفش حي النسيم"), ("/areas/al-sulaymaniyah/", "نقل عفش حي السليمانية"), ("/areas/quwaizah/", "نقل عفش حي قويزة"),
-         ("/services/cheap-furniture-moving/", "نقل عفش اقتصادي بجدة"), ("/services/dyna/", "دينا نقل عفش مغلقة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
+         ("/services/cheap-furniture-moving/", "ارخص نقل عفش بجدة"), ("/services/dyna/", "دينا نقل عفش مغلقة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
     ),
 ]

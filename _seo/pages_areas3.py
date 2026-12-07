@@ -27,7 +27,7 @@ PAGES = [
         ],
         "ونخدم كذلك الأحياء القريبة من مدائن الفهد في جنوب جدة، مثل قويزة، والأمير فواز، والخمرة، والسنابل.",
         [("/areas/quwaizah/", "نقل عفش حي قويزة"), ("/areas/prince-fawaz/", "نقل عفش حي الأمير فواز"), ("/areas/al-khumrah/", "نقل عفش حي الخمرة"),
-         ("/services/cheap-furniture-moving/", "نقل عفش اقتصادي بجدة"), ("/services/dyna/", "دينا نقل عفش مغلقة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
+         ("/services/cheap-furniture-moving/", "ارخص نقل عفش بجدة"), ("/services/dyna/", "دينا نقل عفش مغلقة"), ("/blog/moving-without-elevator/", "نقل العفش بدون مصعد"), ("/prices/", "أسعار نقل العفش بجدة")],
     ),
     area(
         "breiman", "بريمان", "شمال شرق جدة", "فلل ومخططات جديدة",
@@ -52,7 +52,7 @@ PAGES = [
         ],
         "ونخدم كذلك الأحياء القريبة من بريمان، مثل الحمدانية، والسامر، والريان، والأصالة.",
         [("/areas/al-hamdaniyah/", "نقل عفش حي الحمدانية"), ("/areas/al-samer/", "نقل عفش حي السامر"), ("/areas/al-rayyan/", "نقل عفش حي الريان"),
-         ("/services/storage/", "تخزين العفش بجدة"), ("/services/dyna/", "دينا ولوري نقل عفش"), ("/services/dismantling-assembly/", "فك وتركيب عفش بجدة"), ("/prices/", "أسعار نقل العفش بجدة")],
+         ("/services/storage/", "تخزين العفش بجدة"), ("/services/ikea-assembly/", "تركيب اثاث ايكيا بجدة"), ("/services/cleaning/", "تنظيف شقق بجدة"), ("/prices/", "أسعار نقل العفش بجدة")],
     ),
     area(
         "umm-al-salam", "أم السلم", "شرق جدة", "فلل واستراحات",
@@ -102,7 +102,7 @@ PAGES = [
         ],
         "ونخدم كذلك الأحياء القريبة من الأصالة، مثل السامر، والريان، والحمدانية.",
         [("/areas/al-samer/", "نقل عفش حي السامر"), ("/areas/al-rayyan/", "نقل عفش حي الريان"), ("/areas/al-hamdaniyah/", "نقل عفش حي الحمدانية"),
-         ("/services/dismantling-assembly/", "فك وتركيب عفش بجدة"), ("/services/packing/", "تغليف العفش بجدة"), ("/blog/moving-checklist-jeddah/", "قائمة تجهيز نقل العفش"), ("/prices/", "أسعار نقل العفش بجدة")],
+         ("/services/kitchen-dismantling/", "فك وتركيب مطابخ بجدة"), ("/services/cleaning/", "تنظيف شقق بجدة"), ("/blog/moving-checklist-jeddah/", "قائمة تجهيز نقل العفش"), ("/prices/", "أسعار نقل العفش بجدة")],
     ),
     area(
         "al-rayyan", "الريان", "شمال شرق جدة", "فك وتركيب وتغليف",

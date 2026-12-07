@@ -53,6 +53,7 @@ PAGES = {
     "services/storage": ["maraya-alwah-mughallafa", "alwah-dolab-sarir-mughallafa"],
     "services/dyna": ["athath-shaqqa-jahiz-lil-naql", "karasi-mughallafa"],
     "services/cheap-furniture-moving": ["taqm-kanab-mughallaf", "kanab-shaqqa-mughallaf"],
+    "services/ikea-assembly": ["ghurfat-nawm-mafkuka-mughallafa", "alwah-dolab-sarir-mughallafa"],
     "services": ["majlis-villa-mughallaf", "ghurfat-nawm-mafkuka-mughallafa", "tahmeel-afsh-sayyara-mughlaqa"],
     "about": ["saloon-villa-athath-mughallaf", "tawilat-mughallafa-murqqama", "ghurfat-nawm-mafkuka-mughallafa"],
     "prices": ["athath-mughallaf-mamar-shaqqa", "qaat-villa-athath-mughallaf"],
