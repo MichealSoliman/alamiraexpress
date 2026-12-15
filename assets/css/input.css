@@ -378,4 +378,7 @@
   .photo { margin: 0; overflow: hidden; border-radius: 1rem; border: 1px solid #e2e8f0; background: #fff; }
   .photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
   .photo figcaption { padding: .6rem .9rem; font-size: .875rem; line-height: 1.6; color: #475569; }
+
+  /* على الجوال يوجد شريط ثابت بالأسفل، فنخفي الأزرار العائمة حتى لا تغطي النص */
+  @media (max-width: 1023.98px) { .floating-actions { display: none; } }
 }

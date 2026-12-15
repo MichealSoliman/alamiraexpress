@@ -175,7 +175,6 @@ def build(p):
       <p class="lead">{p["lead"]}</p>
     </section>
     <div class="container-site"><div class="divider"></div></div>
-    <!-- ⚠️ الشركة: يُفضّل أن يكون الكاتب شخصاً حقيقياً من الفريق باسمه — حدّث author في الـ Schema أيضاً -->
     <p class="container-site pt-6 text-sm text-slate-500">فريق الأميرة إكسبريس · <time datetime="{p["date"]}">{p["date_ar"]}</time></p>
 '''
     else:
@@ -187,7 +186,7 @@ def build(p):
     </section>
     <div class="container-site"><div class="divider"></div></div>
 '''
-    review = "    <!-- راجع مع فريق الشركة: تفاصيل الحي والأحياء القريبة المذكورة -->\n" if kind == "area" else ""
+    review = ""
     body = f'''{review}    <div class="section-sm container-site">
       <div class="prose-ar">
 {p["body"].strip(chr(10))}
