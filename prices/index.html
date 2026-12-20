@@ -26,10 +26,10 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
 
-  <link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=06c4f1ca">
-  <script src="/assets/js/main.js?v=fb416f16" defer></script>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css?v=1850f2be">
+  <script src="/assets/js/main.js?v=af14d368" defer></script>
   <script src="/assets/js/price-calculator.js?v=28b4d76e" defer></script>
   <script src="/assets/js/analytics.js?v=832806ff" defer></script>
   <script src="https://panel.deraalharam.com/t.js" data-site="d18cba910e2fb651" async></script>
@@ -188,25 +188,25 @@
   <a href="#main" class="skip-link">تخطَّ إلى المحتوى</a>
 
   <!-- ======================= الهيدر (موحد) ======================= -->
-  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md shadow-xs">
-    <div class="container-site flex h-16 items-center justify-between gap-3 lg:h-[74px]">
-      <a href="/" class="flex items-center gap-2.5 no-underline hover:no-underline shrink-0" aria-label="الأميرة إكسبريس لنقل العفش بجدة — الصفحة الرئيسية">
+  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="container-site flex h-16 items-center justify-between gap-4 lg:h-[72px]">
+      <a href="/" class="flex items-center gap-2.5 no-underline hover:no-underline" aria-label="الأميرة إكسبريس لنقل العفش بجدة — الصفحة الرئيسية">
         <img src="/assets/images/logo/logo.svg" alt="" width="40" height="40" class="h-9 w-9 lg:h-10 lg:w-10">
         <span class="leading-tight">
-          <span class="block text-[17px] font-extrabold text-slate-900">الأميرة إكسبريس</span>
-          <span class="block text-xs font-medium text-slate-500">لنقل العفش بجدة</span>
+          <span class="block text-[17px] font-bold text-slate-900">الأميرة إكسبريس</span>
+          <span class="block text-xs text-slate-500">لنقل العفش بجدة</span>
         </span>
       </a>
 
       <nav aria-label="القائمة الرئيسية" class="hidden lg:block">
-        <ul class="flex items-center gap-0.5">
+        <ul class="flex items-center">
           <li><a href="/" class="nav-link">الرئيسية</a></li>
           <li class="relative" data-dropdown>
             <button type="button" class="nav-link gap-1" aria-expanded="false" aria-controls="services-menu" data-dropdown-toggle>
               الخدمات
-              <svg class="h-4 w-4 transition-transform duration-200" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
+              <svg class="h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
             </button>
-            <ul id="services-menu" class="absolute start-0 top-full mt-2 w-64 rounded-2xl border border-slate-200/90 bg-white p-2 shadow-xl shadow-slate-900/10" hidden>
+            <ul id="services-menu" class="absolute start-0 top-full mt-2 w-64 rounded-xl border border-slate-200 bg-white p-2 shadow-lg shadow-slate-200/60" hidden>
               <li><a href="/services/moving-furniture-jeddah/" class="dropdown-link">نقل عفش داخل جدة</a></li>
               <li><a href="/services/dismantling-assembly/" class="dropdown-link">فك وتركيب الأثاث</a></li>
               <li><a href="/services/kitchen-dismantling/" class="dropdown-link">فك وتركيب المطابخ</a></li>
@@ -229,12 +229,8 @@
         </ul>
       </nav>
 
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85" class="btn-whatsapp hidden min-h-[40px] px-3.5 text-[14px] xl:inline-flex" rel="noopener" data-track="click_whatsapp" aria-label="تواصل معنا عبر واتساب">
-          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zM20.5 3.5A11.8 11.8 0 002 17.7L.3 24l6.4-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.5-8.5z"/></svg>
-          <span>واتساب</span>
-        </a>
-        <a href="tel:+966548437382" class="btn-primary hidden min-h-[40px] px-3.5 text-[14px] lg:inline-flex" data-track="click_call">
+      <div class="flex items-center gap-2">
+        <a href="tel:+966548437382" class="btn-primary hidden min-h-[42px] px-4 lg:inline-flex" data-track="click_call">
           <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
           <span class="ltr-num">0548437382</span>
         </a>
@@ -533,29 +529,19 @@
   </main>
 
   <!-- ======================= الفوتر (موحد) ======================= -->
-  <footer class="mt-20 border-t-2 border-gold-500/40 bg-brand-950 text-brand-100">
+  <footer class="mt-20 bg-brand-950 text-brand-100">
     <div class="container-site grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
       <!-- NAP — نفس الصيغة حرفياً في كل مكان -->
       <div>
-        <p class="mb-4 flex items-center gap-2.5 font-extrabold text-white text-base">
-          <img src="/assets/images/logo/logo.svg" alt="" width="36" height="36" class="h-9 w-9" loading="lazy">
+        <p class="mb-4 flex items-center gap-2 font-bold text-white">
+          <img src="/assets/images/logo/logo.svg" alt="" width="32" height="32" class="h-8 w-8" loading="lazy">
           الأميرة إكسبريس لنقل العفش بجدة
         </p>
-        <address class="space-y-2 text-[15px] not-italic text-brand-100/90 leading-relaxed">
+        <address class="space-y-2 text-[15px] not-italic text-brand-100">
           <p>جدة، المملكة العربية السعودية — نخدم كل أحياء جدة وننقل إلى جميع مدن المملكة</p>
           <p>جوال وواتساب: <a href="tel:+966548437382" class="ltr-num font-bold text-gold-300" data-track="click_call">0548437382</a></p>
           <p>متاحون 24 ساعة طوال أيام الأسبوع</p>
         </address>
-        <div class="mt-5 flex flex-wrap gap-2.5">
-          <a href="tel:+966548437382" class="btn-gold min-h-[40px] px-4 text-[13.5px]" data-track="click_call">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
-            اتصل <span class="ltr-num">0548437382</span>
-          </a>
-          <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85" class="btn-whatsapp min-h-[40px] px-4 text-[13.5px]" rel="noopener" data-track="click_whatsapp">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zM20.5 3.5A11.8 11.8 0 002 17.7L.3 24l6.4-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.5-8.5z"/></svg>
-            واتساب
-          </a>
-        </div>
       </div>
 
       <div>
@@ -605,7 +591,6 @@
           <li><a href="/routes/jeddah-to-yanbu/" class="footer-link">ينبع</a></li>
           <li><a href="/routes/" class="footer-link font-bold text-gold-300">كل المدن</a></li>
         </ul>
-        <!-- تابعنا: يُضاف هنا عند إنشاء حسابات السوشيال -->
       </div>
     </div>
 
