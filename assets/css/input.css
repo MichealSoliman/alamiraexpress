@@ -1,40 +1,23 @@
 /* ==========================================================
-   الأميرة إكسبريس — ملف Tailwind المصدر المحسن
+   الأميرة إكسبريس — نظام التصميم الاحترافي (Cairo + عنابي ملكي وذهبي)
    البناء: npx -y tailwindcss@3 -c tailwind.config.js -i assets/css/input.css -o assets/css/style.css --minify
    ========================================================== */
 
-/* ---------- الخطوط (محلية، وزنان فقط، swap) ---------- */
+/* ---------- خط Cairo المحلي (متغير للأوزان 400-800، swap) ---------- */
 @font-face {
-  font-family: 'IBM Plex Sans Arabic';
+  font-family: 'Cairo';
   font-style: normal;
-  font-weight: 400;
+  font-weight: 400 800;
   font-display: swap;
-  src: url('/assets/fonts/ibm-plex-sans-arabic-400.woff2') format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+  src: url('/assets/fonts/cairo-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EEBB;
 }
 @font-face {
-  font-family: 'IBM Plex Sans Arabic';
+  font-family: 'Cairo';
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400 800;
   font-display: swap;
-  src: url('/assets/fonts/ibm-plex-sans-arabic-700.woff2') format('woff2');
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
-}
-/* الأرقام والحروف اللاتينية (أرقام الجوال، السجل التجاري) */
-@font-face {
-  font-family: 'IBM Plex Sans Arabic';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('/assets/fonts/ibm-plex-sans-arabic-latin-400.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'IBM Plex Sans Arabic';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('/assets/fonts/ibm-plex-sans-arabic-latin-700.woff2') format('woff2');
+  src: url('/assets/fonts/cairo-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -42,9 +25,6 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ==========================================================
-   نظام التصميم الراقي: عنابي فاخر + لمسات ذهبية + مساحات متناسقة
-   ========================================================== */
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
@@ -56,14 +36,14 @@
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
   body {
-    @apply bg-white font-sans text-[17px] leading-[1.9] text-slate-700 antialiased;
+    @apply bg-white font-sans text-[16.5px] leading-[1.85] text-slate-700 antialiased;
     padding-bottom: calc(4.75rem + env(safe-area-inset-bottom));
   }
   @media (min-width: 1024px) { body { padding-bottom: 0; } }
 
   h1, h2, h3, h4 { @apply font-bold leading-snug text-slate-900 tracking-tight; }
-  h1 { @apply text-[2.05rem] md:text-[2.75rem]; line-height: 1.3; }
-  h2 { @apply text-[1.5rem] md:text-[1.85rem]; line-height: 1.35; }
+  h1 { @apply text-[2rem] md:text-[2.75rem]; line-height: 1.28; }
+  h2 { @apply text-[1.5rem] md:text-[1.9rem]; line-height: 1.35; }
   h3 { @apply text-lg md:text-[1.2rem]; }
   a  { @apply text-brand-700 underline-offset-4 transition-colors; }
   a:hover { @apply text-brand-800 underline; }
@@ -83,18 +63,18 @@
     @apply absolute start-3 top-3 z-[100] -translate-y-24 rounded-xl bg-brand-700 px-5 py-2.5 font-bold text-white shadow-lg no-underline transition-transform focus:translate-y-0;
   }
 
-  /* ---------- الأزرار بتأثيرات فاخرة ---------- */
+  /* ---------- الأزرار الاحترافية ---------- */
   .btn {
     @apply inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-xl px-5 text-[15px] font-bold no-underline transition-all duration-200 active:scale-[0.98] select-none;
   }
   .btn-primary {
-    @apply btn bg-gradient-to-r from-brand-700 via-brand-700 to-brand-800 text-white shadow-md shadow-brand-700/25 hover:from-brand-800 hover:to-brand-900 hover:shadow-lg hover:shadow-brand-700/35 hover:-translate-y-0.5 hover:no-underline;
+    @apply btn bg-gradient-to-r from-brand-700 via-brand-700 to-brand-800 text-white shadow-md shadow-brand-700/20 hover:from-brand-800 hover:to-brand-900 hover:shadow-lg hover:shadow-brand-700/30 hover:-translate-y-0.5 hover:no-underline;
   }
   .btn-whatsapp {
-    @apply btn bg-gradient-to-r from-[#128c4b] to-[#0f7a3f] text-white shadow-md shadow-whatsapp/25 hover:from-[#159d54] hover:to-[#128c4b] hover:shadow-lg hover:shadow-whatsapp/35 hover:-translate-y-0.5 hover:no-underline;
+    @apply btn bg-gradient-to-r from-[#128c4b] to-[#0f7a3f] text-white shadow-md shadow-whatsapp/20 hover:from-[#159d54] hover:to-[#128c4b] hover:shadow-lg hover:shadow-whatsapp/30 hover:-translate-y-0.5 hover:no-underline;
   }
   .btn-outline {
-    @apply btn border border-slate-300/80 bg-white text-slate-800 shadow-sm hover:border-brand-600 hover:bg-brand-50/50 hover:text-brand-700 hover:-translate-y-0.5 hover:no-underline;
+    @apply btn border border-slate-300/90 bg-white text-slate-800 shadow-xs hover:border-brand-600 hover:bg-brand-50/50 hover:text-brand-800 hover:-translate-y-0.5 hover:no-underline;
   }
   .btn-gold {
     @apply btn bg-gradient-to-r from-[#f8e5a0] via-[#dfb03a] to-[#c99424] text-brand-950 font-extrabold shadow-md shadow-gold-500/25 hover:from-[#fdf0bc] hover:via-[#e6bd4b] hover:to-[#d4a233] hover:shadow-lg hover:shadow-gold-500/35 hover:-translate-y-0.5 hover:no-underline;
@@ -103,45 +83,45 @@
     @apply inline-flex h-11 w-11 items-center justify-center rounded-xl text-slate-700 transition-colors hover:bg-slate-100 hover:text-brand-700 active:scale-95;
   }
 
-  /* ---------- الهيدر بتأثير الزجاج الحديث ---------- */
+  /* ---------- الهيدر والتنقل ---------- */
   .nav-link {
-    @apply inline-flex min-h-[42px] items-center rounded-lg px-3.5 text-[15px] font-medium text-slate-700 no-underline transition-all duration-150 hover:bg-brand-50/80 hover:text-brand-800 hover:no-underline;
+    @apply inline-flex min-h-[40px] items-center rounded-lg px-3 text-[14.5px] font-semibold text-slate-700 no-underline transition-all duration-150 hover:bg-brand-50/80 hover:text-brand-800 hover:no-underline;
   }
   .nav-link[aria-current="page"] {
     @apply bg-brand-50 text-brand-800 font-bold shadow-xs;
   }
   .dropdown-link {
-    @apply flex min-h-[42px] items-center rounded-lg px-3.5 text-[14.5px] font-medium text-slate-700 no-underline transition-colors hover:bg-brand-50 hover:text-brand-800 hover:no-underline;
+    @apply flex min-h-[40px] items-center gap-2 rounded-lg px-3 text-[14px] font-medium text-slate-700 no-underline transition-colors hover:bg-brand-50 hover:text-brand-800 hover:no-underline;
   }
   .mobile-link {
-    @apply flex min-h-[50px] items-center rounded-xl px-3 border-b border-slate-100/80 text-base font-medium text-slate-800 no-underline transition-colors hover:bg-brand-50/60 hover:text-brand-700 hover:no-underline;
+    @apply flex min-h-[48px] items-center rounded-xl px-3 border-b border-slate-100/80 text-[15.5px] font-semibold text-slate-800 no-underline transition-colors hover:bg-brand-50/60 hover:text-brand-700 hover:no-underline;
   }
 
   /* ---------- الأقسام والمساحات ---------- */
   .section       { @apply py-16 md:py-24; }
   .section-sm    { @apply py-12 md:py-16; }
-  .section-title { @apply mb-3.5 tracking-tight text-slate-900; }
-  .section-lead  { @apply mb-12 max-w-2xl text-[17px] md:text-lg text-slate-600 leading-relaxed; }
+  .section-title { @apply mb-3 tracking-tight text-slate-900 font-extrabold; }
+  .section-lead  { @apply mb-10 max-w-2xl text-[16.5px] md:text-[17.5px] text-slate-600 leading-relaxed; }
   .eyebrow       {
-    @apply inline-flex items-center gap-1.5 rounded-full bg-brand-50/90 border border-brand-200/80 px-3.5 py-1 text-xs md:text-sm font-bold text-brand-700 mb-3 shadow-xs;
+    @apply inline-flex items-center gap-2 rounded-full bg-brand-50 border border-brand-200/80 px-3.5 py-1 text-xs md:text-[13px] font-bold text-brand-700 mb-3 shadow-xs;
   }
   .divider       { @apply border-t border-slate-200/80; }
 
-  /* هيرو الصفحات الفرعية: مضبوط دائماً داخل container-site لعدم الالتصاق بالحواف */
+  /* هيرو الصفحات الفرعية */
   .page-hero {
     @apply container-site pb-10 pt-6 md:pb-14 md:pt-8;
   }
   .page-hero h1 {
-    @apply mt-2 text-slate-900 font-extrabold text-[1.95rem] md:text-[2.65rem] leading-[1.3] tracking-tight;
+    @apply mt-2 text-slate-900 font-extrabold text-[1.9rem] md:text-[2.6rem] leading-[1.3] tracking-tight;
   }
   .page-hero .lead {
     @apply mt-4 max-w-3xl text-lg text-slate-600 md:text-xl leading-[1.85];
   }
 
-  /* قائمة المميزات (Checks) */
-  .checks { @apply mt-8 flex flex-wrap gap-2.5 text-[14.5px]; }
+  /* قائمة المميزات */
+  .checks { @apply mt-7 flex flex-wrap gap-2.5 text-[14px]; }
   .checks li {
-    @apply inline-flex items-center gap-2 rounded-lg bg-slate-50/90 border border-slate-200/80 px-3.5 py-1.5 font-medium text-slate-700 shadow-xs;
+    @apply inline-flex items-center gap-2 rounded-xl bg-slate-50 border border-slate-200/90 px-3.5 py-1.5 font-semibold text-slate-700 shadow-xs;
   }
   .checks li::before {
     content: '✓';
@@ -157,10 +137,10 @@
 
   /* ---------- البطاقات الفاخرة ---------- */
   .card {
-    @apply rounded-2xl border border-slate-200/80 bg-white p-6 md:p-7 shadow-card transition-all duration-300;
+    @apply rounded-2xl border border-slate-200/85 bg-white p-6 md:p-7 shadow-card transition-all duration-300;
   }
   .card:has(.card-link) {
-    @apply relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-brand-300/80 hover:shadow-card-hover;
+    @apply relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-brand-300/90 hover:shadow-card-hover;
   }
   .card:has(.card-link)::before {
     content: '';
@@ -169,6 +149,9 @@
   .card:has(.card-link):hover::before {
     @apply opacity-100;
   }
+  .card-featured {
+    @apply relative overflow-hidden rounded-2xl border border-brand-200/80 bg-gradient-to-br from-brand-50/80 via-white to-gold-50/50 p-6 md:p-8 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brand-400 hover:shadow-card-hover;
+  }
   .card-link {
     @apply text-slate-900 font-bold no-underline transition-colors hover:no-underline;
   }
@@ -176,24 +159,41 @@
     content: '';
     @apply absolute inset-0 rounded-2xl;
   }
-  .card:hover .card-link {
+  .card:hover .card-link,
+  .card-featured:hover .card-link {
     @apply text-brand-800;
   }
   .card p {
     @apply text-[15px] leading-7 text-slate-600;
   }
 
-  /* دوائر أرقام الخطوات */
-  .step-num {
-    @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-brand-600 to-brand-800 text-sm font-bold text-white shadow-md shadow-brand-700/25;
+  /* مربعات الأيقونات */
+  .icon-box {
+    @apply inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-200/60 transition-colors;
+  }
+  .icon-box-gold {
+    @apply inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gold-50 text-gold-700 ring-1 ring-gold-300/60;
   }
 
-  /* ميزات بعمودين مع بطاقة ناعمة وخط جانبي جذاب */
-  .feature {
-    @apply relative rounded-r-2xl rounded-l-none border-s-4 border-brand-500 bg-gradient-to-l from-transparent to-brand-50/30 p-5 transition-all duration-200 hover:border-brand-600 hover:bg-brand-50/50 hover:shadow-xs;
+  /* دوائر أرقام الخطوات */
+  .step-num {
+    @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-brand-600 to-brand-800 text-sm font-extrabold text-white shadow-md shadow-brand-700/25;
   }
-  .feature h3 { @apply mb-1.5 text-slate-900 font-bold; }
+
+  /* ميزات تحريرية */
+  .feature {
+    @apply relative rounded-2xl border border-slate-200/80 bg-white p-6 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-300/80 hover:shadow-card;
+  }
+  .feature h3 { @apply mb-2 text-slate-900 font-bold; }
   .feature p  { @apply text-[15px] leading-7 text-slate-600; }
+
+  /* تبويبات مناطق جدة */
+  .area-tab {
+    @apply inline-flex min-h-[42px] items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-slate-700 shadow-xs transition-all hover:border-brand-300 hover:bg-brand-50/50 hover:text-brand-800;
+  }
+  .area-tab[aria-selected="true"] {
+    @apply border-brand-700 bg-brand-700 text-white shadow-md shadow-brand-700/20 hover:bg-brand-800 hover:text-white;
+  }
 
   /* قوائم الأحياء */
   .area-list { @apply mt-4 flex flex-wrap gap-2; }
@@ -212,7 +212,7 @@
     @apply flex min-h-[64px] items-center justify-between gap-3 rounded-xl border border-slate-200/90 bg-white px-5 font-semibold text-slate-900 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-card hover:text-brand-800 hover:no-underline;
   }
   .route-card span:last-child {
-    @apply rounded-md bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600 transition-colors;
+    @apply rounded-lg bg-brand-50 px-2.5 py-1 text-xs font-bold text-brand-800 transition-colors;
   }
 
   /* ---------- مسار التنقل (Breadcrumbs) ---------- */
@@ -237,14 +237,14 @@
   .prose-ar { @apply max-w-3xl text-[16.5px] leading-[1.95] text-slate-700; }
   .prose-ar > * + * { @apply mt-6; }
   .prose-ar h2 {
-    @apply mt-14 border-t border-slate-200/80 pt-10 text-[1.5rem] font-bold text-slate-900;
+    @apply mt-14 border-t border-slate-200/80 pt-10 text-[1.5rem] font-extrabold text-slate-900;
   }
   .prose-ar > h2:first-child { @apply mt-0 border-0 pt-0; }
   .prose-ar h3 { @apply mt-8 text-xl font-bold text-slate-900; }
   .prose-ar ul { @apply list-disc space-y-2.5 ps-6 marker:text-brand-500; }
   .prose-ar ol { @apply list-decimal space-y-2.5 ps-6 marker:font-bold marker:text-brand-700; }
   .prose-ar strong { @apply font-bold text-slate-900; }
-  
+
   /* جداول الأسعار والمقارنات المنسقة */
   .prose-ar table {
     @apply w-full border-collapse rounded-xl overflow-hidden shadow-xs my-6 text-[15px] border border-slate-200/90;
@@ -262,40 +262,40 @@
   /* ---------- الأسئلة الشائعة الأنيقة ---------- */
   .faq-list { @apply space-y-3.5 border-0; }
   .faq-item {
-    @apply rounded-xl border border-slate-200/90 bg-white shadow-xs transition-all duration-200 overflow-hidden;
+    @apply rounded-2xl border border-slate-200/90 bg-white shadow-xs transition-all duration-200 overflow-hidden;
   }
   .faq-item > summary {
-    @apply flex min-h-[58px] items-center justify-between gap-4 px-5 py-4 font-bold text-slate-900 transition-colors hover:text-brand-700 select-none;
+    @apply flex min-h-[60px] items-center justify-between gap-4 px-6 py-4 font-bold text-slate-900 transition-colors hover:text-brand-700 select-none;
   }
   .faq-item > summary::after {
     content: '+';
-    @apply inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-lg font-normal leading-none text-slate-500 transition-transform;
+    @apply inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-lg font-normal leading-none text-slate-600 transition-all;
   }
   .faq-item[open] {
-    @apply border-brand-200/90 bg-brand-50/20 shadow-xs;
+    @apply border-brand-200 bg-brand-50/25 shadow-card;
   }
   .faq-item[open] > summary {
     @apply text-brand-800;
   }
   .faq-item[open] > summary::after {
     content: '−';
-    @apply bg-brand-100 text-brand-700 font-bold;
+    @apply bg-brand-700 text-white font-bold;
   }
   .faq-item > div {
-    @apply border-t border-slate-200/70 px-5 pb-5 pt-3 text-slate-600 leading-relaxed;
+    @apply border-t border-slate-200/70 px-6 pb-5 pt-3.5 text-slate-600 leading-relaxed;
   }
 
   /* ---------- دعوة للتواصل الفاخرة ---------- */
   .cta-box {
-    @apply relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-900 via-brand-950 to-brand-900 p-8 sm:p-14 text-center text-white shadow-2xl shadow-brand-950/20 border border-brand-800/40;
+    @apply relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-900 via-brand-950 to-[#1f0914] p-8 sm:p-14 text-center text-white shadow-2xl shadow-brand-950/20 border border-brand-800/40;
   }
   .cta-box::before {
     content: '';
     @apply absolute inset-0 pointer-events-none;
-    background: radial-gradient(circle at 50% 0%, rgba(223, 176, 58, 0.16), transparent 70%);
+    background: radial-gradient(circle at 50% 0%, rgba(223, 176, 58, 0.18), transparent 70%);
   }
-  .cta-box h2 { @apply text-white font-extrabold text-2xl md:text-3xl; }
-  .cta-box p  { @apply mx-auto mt-4 max-w-xl text-brand-100 text-base md:text-lg leading-relaxed; }
+  .cta-box h2 { @apply relative text-white font-extrabold text-2xl md:text-3xl; }
+  .cta-box p  { @apply relative mx-auto mt-4 max-w-xl text-brand-100 text-base md:text-lg leading-relaxed; }
   .cta-box .btn-primary {
     @apply bg-gradient-to-r from-[#f8e5a0] via-[#dfb03a] to-[#c99424] text-brand-950 font-extrabold shadow-lg shadow-gold-500/30 hover:from-[#fdf0bc] hover:via-[#e6bd4b] hover:to-[#d4a233];
   }
@@ -309,7 +309,7 @@
 
   /* ---------- الفوتر الراقي ---------- */
   .footer-title {
-    @apply mb-4 text-sm font-bold text-white tracking-wider flex items-center gap-2;
+    @apply mb-4 text-sm font-bold text-white tracking-wide flex items-center gap-2;
   }
   .footer-title::after {
     content: '';
@@ -319,50 +319,22 @@
     @apply inline-flex min-h-[32px] items-center text-[14.5px] text-brand-100/90 no-underline transition-all hover:text-gold-300 hover:translate-x-[-2px] hover:no-underline;
   }
 
-  /* ---------- أزرار التواصل العائمة (واتساب واتصال) ---------- */
+  /* ---------- أزرار التواصل العائمة ---------- */
   .floating-actions {
     @apply fixed z-40 flex flex-col gap-3 left-6;
     bottom: 2rem;
   }
-  @media (max-width: 1023px) {
-    .floating-actions {
-      left: 1rem;
-      bottom: calc(5.25rem + env(safe-area-inset-bottom));
-      gap: 0.65rem;
-    }
-  }
+  @media (max-width: 1023.98px) { .floating-actions { display: none; } }
 
   .floating-btn {
     @apply relative flex h-14 w-14 items-center justify-center rounded-full text-white shadow-xl transition-all duration-300 hover:scale-110 active:scale-95 no-underline hover:no-underline;
   }
-  @media (max-width: 640px) {
-    .floating-btn {
-      @apply h-12 w-12;
-    }
-    .floating-btn svg {
-      @apply h-5 w-5;
-    }
-  }
-
   .floating-btn-whatsapp {
     @apply bg-gradient-to-tr from-[#0b6333] via-[#0f7a3f] to-[#16a34a] shadow-whatsapp/50;
   }
-  .floating-btn-whatsapp::before {
-    content: '';
-    @apply absolute -inset-1 rounded-full bg-[#16a34a] opacity-35 animate-ping pointer-events-none;
-    animation-duration: 2.8s;
-  }
-
   .floating-btn-call {
     @apply bg-gradient-to-tr from-[#4a152d] via-[#722847] to-[#9c3660] shadow-brand-700/50;
   }
-  .floating-btn-call::before {
-    content: '';
-    @apply absolute -inset-1 rounded-full bg-[#722847] opacity-30 animate-ping pointer-events-none;
-    animation-duration: 3.2s;
-    animation-delay: 1.4s;
-  }
-
   .floating-btn-tooltip {
     @apply absolute left-full ms-3.5 hidden whitespace-nowrap rounded-xl bg-slate-900/90 backdrop-blur-md px-3.5 py-1.5 text-xs font-bold text-white shadow-xl pointer-events-none transition-all duration-200 lg:block opacity-0 translate-x-[-8px];
   }
@@ -370,15 +342,21 @@
     @apply opacity-100 translate-x-0;
   }
 
-  /* صور الأعمال الحقيقية (assets/images/work) — CSS عادي لا يحتاج إعادة بناء */
+  /* ---------- معرض الأعمال والصور ---------- */
   .photo-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   @media (min-width: 768px) { .photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .photo-grid:has(> :only-child) { grid-template-columns: 1fr; max-width: 42rem; }
   @media (min-width: 768px) { .photo-grid:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 56rem; } }
-  .photo { margin: 0; overflow: hidden; border-radius: 1rem; border: 1px solid #e2e8f0; background: #fff; }
-  .photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-  .photo figcaption { padding: .6rem .9rem; font-size: .875rem; line-height: 1.6; color: #475569; }
+  .photo { margin: 0; overflow: hidden; border-radius: 1rem; border: 1px solid #e2e8f0; background: #fff; box-shadow: 0 4px 20px -2px rgba(63, 21, 40, 0.05); }
+  .photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .35s ease; }
+  .photo:hover img { transform: scale(1.03); }
+  .photo figcaption { padding: .75rem 1rem; font-size: .875rem; line-height: 1.6; color: #475569; }
 
-  /* على الجوال يوجد شريط ثابت بالأسفل، فنخفي الأزرار العائمة حتى لا تغطي النص */
-  @media (max-width: 1023.98px) { .floating-actions { display: none; } }
+  /* نافذة تكبير الصور (Lightbox) */
+  .lightbox-backdrop {
+    @apply fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/90 p-4 backdrop-blur-sm;
+  }
+  .lightbox-close {
+    @apply fixed top-4 end-4 z-[101] inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white transition hover:bg-white/25;
+  }
 }

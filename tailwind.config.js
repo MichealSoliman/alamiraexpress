@@ -46,7 +46,7 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: ['"IBM Plex Sans Arabic"', 'Tahoma', 'Arial', 'sans-serif'],
+        sans: ['"Cairo"', 'Tahoma', 'Arial', 'sans-serif'],
       },
       maxWidth: {
         site: '80rem',

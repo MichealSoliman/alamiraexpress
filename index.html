@@ -26,10 +26,10 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
 
-  <link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=1850f2be">
-  <script src="/assets/js/main.js?v=af14d368" defer></script>
+  <link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css?v=06c4f1ca">
+  <script src="/assets/js/main.js?v=fb416f16" defer></script>
   <script src="/assets/js/analytics.js?v=832806ff" defer></script>
   <script src="https://panel.deraalharam.com/t.js" data-site="d18cba910e2fb651" async></script>
 
@@ -164,25 +164,25 @@
   <a href="#main" class="skip-link">تخطَّ إلى المحتوى</a>
 
   <!-- ======================= الهيدر (موحد) ======================= -->
-  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
-    <div class="container-site flex h-16 items-center justify-between gap-4 lg:h-[72px]">
-      <a href="/" class="flex items-center gap-2.5 no-underline hover:no-underline" aria-label="الأميرة إكسبريس لنقل العفش بجدة — الصفحة الرئيسية">
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md shadow-xs">
+    <div class="container-site flex h-16 items-center justify-between gap-3 lg:h-[74px]">
+      <a href="/" class="flex items-center gap-2.5 no-underline hover:no-underline shrink-0" aria-label="الأميرة إكسبريس لنقل العفش بجدة — الصفحة الرئيسية">
         <img src="/assets/images/logo/logo.svg" alt="" width="40" height="40" class="h-9 w-9 lg:h-10 lg:w-10">
         <span class="leading-tight">
-          <span class="block text-[17px] font-bold text-slate-900">الأميرة إكسبريس</span>
-          <span class="block text-xs text-slate-500">لنقل العفش بجدة</span>
+          <span class="block text-[17px] font-extrabold text-slate-900">الأميرة إكسبريس</span>
+          <span class="block text-xs font-medium text-slate-500">لنقل العفش بجدة</span>
         </span>
       </a>
 
       <nav aria-label="القائمة الرئيسية" class="hidden lg:block">
-        <ul class="flex items-center">
+        <ul class="flex items-center gap-0.5">
           <li><a href="/" class="nav-link" aria-current="page">الرئيسية</a></li>
           <li class="relative" data-dropdown>
             <button type="button" class="nav-link gap-1" aria-expanded="false" aria-controls="services-menu" data-dropdown-toggle>
               الخدمات
-              <svg class="h-4 w-4 transition-transform" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
+              <svg class="h-4 w-4 transition-transform duration-200" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
             </button>
-            <ul id="services-menu" class="absolute start-0 top-full mt-2 w-64 rounded-xl border border-slate-200 bg-white p-2 shadow-lg shadow-slate-200/60" hidden>
+            <ul id="services-menu" class="absolute start-0 top-full mt-2 w-64 rounded-2xl border border-slate-200/90 bg-white p-2 shadow-xl shadow-slate-900/10" hidden>
               <li><a href="/services/moving-furniture-jeddah/" class="dropdown-link">نقل عفش داخل جدة</a></li>
               <li><a href="/services/dismantling-assembly/" class="dropdown-link">فك وتركيب الأثاث</a></li>
               <li><a href="/services/kitchen-dismantling/" class="dropdown-link">فك وتركيب المطابخ</a></li>
@@ -205,8 +205,12 @@
         </ul>
       </nav>
 
-      <div class="flex items-center gap-2">
-        <a href="tel:+966548437382" class="btn-primary hidden min-h-[42px] px-4 lg:inline-flex" data-track="click_call">
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%86%D9%82%D9%84%20%D8%B9%D9%81%D8%B4" class="btn-whatsapp hidden min-h-[40px] px-3.5 text-[14px] xl:inline-flex" rel="noopener" data-track="click_whatsapp" aria-label="تواصل معنا عبر واتساب">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zM20.5 3.5A11.8 11.8 0 002 17.7L.3 24l6.4-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.5-8.5z"/></svg>
+          <span>واتساب</span>
+        </a>
+        <a href="tel:+966548437382" class="btn-primary hidden min-h-[40px] px-3.5 text-[14px] lg:inline-flex" data-track="click_call">
           <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
           <span class="ltr-num">0548437382</span>
         </a>
@@ -252,22 +256,24 @@
   <main id="main">
     <!-- ===== Hero ===== -->
     <section class="relative overflow-hidden bg-gradient-to-br from-brand-950 via-brand-900 to-[#1f0914] text-white border-b border-brand-800/40">
-      <!-- تأثيرات إضاءة خلفية ديكورية ناعمة -->
       <div class="pointer-events-none absolute -top-40 -start-40 h-96 w-96 rounded-full bg-brand-600/20 blur-3xl" aria-hidden="true"></div>
-      <div class="pointer-events-none absolute -bottom-40 end-0 h-96 w-96 rounded-full bg-gold-500/10 blur-3xl" aria-hidden="true"></div>
-      <div class="container-site relative grid gap-12 pb-16 pt-12 md:pb-24 md:pt-16 lg:grid-cols-12 lg:items-center">
+      <div class="pointer-events-none absolute -bottom-40 end-0 h-96 w-96 rounded-full bg-gold-500/15 blur-3xl" aria-hidden="true"></div>
+      <div class="container-site relative grid gap-10 pb-14 pt-10 md:pb-20 md:pt-14 lg:grid-cols-12 lg:items-center lg:gap-12">
         <div class="lg:col-span-7">
-          <p class="eyebrow bg-gold-400/15 border-gold-400/30 text-gold-300 font-semibold shadow-xs">خبرة 10 سنوات في نقل الأثاث</p>
-          <h1 class="text-white text-[2.2rem] md:text-[3rem] font-extrabold tracking-tight">شركة نقل عفش بجدة – الأميرة إكسبريس</h1>
-          <p class="mt-5 max-w-xl text-lg text-brand-100 md:text-xl leading-[1.85]">
+          <p class="eyebrow bg-gold-400/15 border-gold-400/35 text-gold-300 font-bold shadow-xs">
+            <svg class="h-4 w-4 text-gold-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+            خبرة 10 سنوات في نقل الأثاث
+          </p>
+          <h1 class="text-white text-[2.1rem] sm:text-[2.5rem] lg:text-[2.95rem] font-extrabold tracking-tight leading-[1.25]">شركة نقل عفش بجدة – الأميرة إكسبريس</h1>
+          <p class="mt-5 max-w-xl text-[17px] md:text-xl text-brand-100 leading-[1.85]">
             شركة نقل عفش بجدة تنقل عفش الشقق والفلل والمكاتب داخل جدة وإلى جميع مدن المملكة، مع الفك والتركيب والتغليف، وبسيارات مغلقة تحمي أثاثك طوال الطريق.
           </p>
           <div class="mt-8 flex flex-col gap-3.5 sm:flex-row">
-            <a href="tel:+966548437382" class="btn-gold" data-track="click_call">
+            <a href="tel:+966548437382" class="btn-gold text-base px-6" data-track="click_call">
               <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
               اتصل <span class="ltr-num">0548437382</span>
             </a>
-            <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%86%D9%82%D9%84%20%D8%B9%D9%81%D8%B4" class="btn-whatsapp" rel="noopener" data-track="click_whatsapp">
+            <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%86%D9%82%D9%84%20%D8%B9%D9%81%D8%B4" class="btn-whatsapp text-base px-6" rel="noopener" data-track="click_whatsapp">
               <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zM20.5 3.5A11.8 11.8 0 002 17.7L.3 24l6.4-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.5-8.5z"/></svg>
               اطلب السعر على واتساب
             </a>
@@ -275,181 +281,302 @@
           <ul class="checks checks-dark"><li>معاينة مجانية</li><li>ضمان ضد التلف</li><li>حضور في نفس اليوم</li><li>متاحون 24 ساعة</li></ul>
         </div>
 
-        <!-- مكان صورة حقيقية لاحقاً (الفريق + السيارة باللوجو) -->
         <div class="lg:col-span-5">
-          <div class="card relative overflow-hidden border border-white/20 bg-white/95 p-7 shadow-2xl shadow-black/30 backdrop-blur-md">
-            <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-gold-400 via-brand-500 to-brand-700"></div>
-            <h2 class="text-xl font-bold text-slate-900">لتحصل على سعر دقيق بسرعة</h2>
-            <p class="mt-1 text-[15px] text-slate-600">أرسل لنا على واتساب:</p>
-            <ol class="mt-5 space-y-3.5 text-[15px] text-slate-700">
-              <li class="flex items-start gap-3.5"><span class="step-num">1</span><span class="pt-1 font-medium">الحي أو المدينة التي تنتقل منها وإليها</span></li>
-              <li class="flex items-start gap-3.5"><span class="step-num">2</span><span class="pt-1 font-medium">نوع السكن وعدد الغرف</span></li>
-              <li class="flex items-start gap-3.5"><span class="step-num">3</span><span class="pt-1 font-medium">رقم الدور، وهل يوجد مصعد</span></li>
-              <li class="flex items-start gap-3.5"><span class="step-num">4</span><span class="pt-1 font-medium">الخدمات: فك وتركيب، تغليف، تخزين</span></li>
-              <li class="flex items-start gap-3.5"><span class="step-num">5</span><span class="pt-1 font-medium">الموعد المناسب، وصور للعفش إن أمكن</span></li>
-            </ol>
+          <div class="relative overflow-hidden rounded-3xl border border-white/15 bg-brand-900/60 p-2 shadow-2xl shadow-black/40">
+            <img src="/assets/images/fleet-dyna.webp" alt="دينا مغلقة لنقل العفش بجدة — الأميرة إكسبريس" width="1200" height="800" fetchpriority="high" decoding="sync" class="aspect-[4/3] w-full rounded-2xl object-cover">
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ===== قسم طلب السعر ===== -->
+    <section class="border-b border-slate-200/80 bg-slate-50/80 py-12 md:py-16" aria-labelledby="quote-steps-title">
+      <div class="container-site">
+        <div class="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-7 sm:p-10 shadow-card">
+          <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-gold-400 via-brand-500 to-brand-700"></div>
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <div>
+              <h2 id="quote-steps-title" class="text-2xl font-extrabold text-slate-900">لتحصل على سعر دقيق بسرعة</h2>
+              <p class="mt-1.5 text-base font-medium text-slate-600">أرسل لنا على واتساب:</p>
+            </div>
+            <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%86%D9%82%D9%84%20%D8%B9%D9%81%D8%B4" class="btn-whatsapp shrink-0" rel="noopener" data-track="click_whatsapp">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zM20.5 3.5A11.8 11.8 0 002 17.7L.3 24l6.4-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.5-8.5z"/></svg>
+              اطلب السعر على واتساب
+            </a>
+          </div>
+
+          <ol class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            <li class="flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4">
+              <div class="flex items-center justify-between">
+                <span class="step-num">1</span>
+                <svg class="h-5 w-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              </div>
+              <span class="text-[14.5px] font-semibold text-slate-800 leading-relaxed">الحي أو المدينة التي تنتقل منها وإليها</span>
+            </li>
+            <li class="flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4">
+              <div class="flex items-center justify-between">
+                <span class="step-num">2</span>
+                <svg class="h-5 w-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+              </div>
+              <span class="text-[14.5px] font-semibold text-slate-800 leading-relaxed">نوع السكن وعدد الغرف</span>
+            </li>
+            <li class="flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4">
+              <div class="flex items-center justify-between">
+                <span class="step-num">3</span>
+                <svg class="h-5 w-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"/></svg>
+              </div>
+              <span class="text-[14.5px] font-semibold text-slate-800 leading-relaxed">رقم الدور، وهل يوجد مصعد</span>
+            </li>
+            <li class="flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4">
+              <div class="flex items-center justify-between">
+                <span class="step-num">4</span>
+                <svg class="h-5 w-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg>
+              </div>
+              <span class="text-[14.5px] font-semibold text-slate-800 leading-relaxed">الخدمات: فك وتركيب، تغليف، تخزين</span>
+            </li>
+            <li class="flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4 sm:col-span-2 lg:col-span-1">
+              <div class="flex items-center justify-between">
+                <span class="step-num">5</span>
+                <svg class="h-5 w-5 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/></svg>
+              </div>
+              <span class="text-[14.5px] font-semibold text-slate-800 leading-relaxed">الموعد المناسب، وصور للعفش إن أمكن</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== الثقة ===== -->
-    <section aria-labelledby="trust-title" class="border-b border-brand-100/80 bg-gradient-to-r from-brand-50/70 via-white to-brand-50/70 py-4">
+    <section aria-labelledby="trust-title" class="border-b border-slate-200/80 bg-white py-12 md:py-16">
       <h2 id="trust-title" class="sr-only">لماذا يثق بنا العملاء</h2>
-      <div class="container-site grid divide-y divide-brand-100/80 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x lg:divide-x-reverse lg:divide-brand-100/80">
-        <div class="group p-6 lg:first:ps-0 transition-colors hover:bg-white/80 rounded-2xl">
-          <p class="font-bold text-slate-900 text-lg flex items-center gap-2">
-            <span class="h-2 w-2 rounded-full bg-brand-600"></span>
-            10 سنوات خبرة
-          </p>
-          <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">نعرف أحياء جدة وأنظمة عماراتها وأبراجها.</p>
+      <div class="container-site grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-brand-100 bg-gradient-to-b from-brand-50/60 to-white p-6 shadow-xs transition-all hover:border-brand-300 hover:shadow-card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M18.75 4.236c.982.143 1.954.317 2.916.52A6.003 6.003 0 0016.27 9.728M18.75 4.236V4.5c0 2.108-.966 3.99-2.48 5.228m0 0a6.003 6.003 0 01-2.52.852m0 0a6.003 6.003 0 01-2.52-.852"/></svg>
+          </div>
+          <p class="font-extrabold text-slate-900 text-lg">10 سنوات خبرة</p>
+          <p class="mt-1.5 text-[15px] text-slate-600 leading-relaxed">نعرف أحياء جدة وأنظمة عماراتها وأبراجها.</p>
         </div>
-        <div class="group p-6 transition-colors hover:bg-white/80 rounded-2xl">
-          <p class="font-bold text-slate-900 text-lg flex items-center gap-2">
-            <span class="h-2 w-2 rounded-full bg-brand-600"></span>
-            ضمان ضد التلف
-          </p>
-          <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">نتحمل مسؤولية أي ضرر يحدث أثناء عملنا.</p>
+        <div class="rounded-2xl border border-brand-100 bg-gradient-to-b from-brand-50/60 to-white p-6 shadow-xs transition-all hover:border-brand-300 hover:shadow-card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+          </div>
+          <p class="font-extrabold text-slate-900 text-lg">ضمان ضد التلف</p>
+          <p class="mt-1.5 text-[15px] text-slate-600 leading-relaxed">نتحمل مسؤولية أي ضرر يحدث أثناء عملنا.</p>
         </div>
-        <div class="group p-6 transition-colors hover:bg-white/80 rounded-2xl">
-          <p class="font-bold text-slate-900 text-lg flex items-center gap-2">
-            <span class="h-2 w-2 rounded-full bg-brand-600"></span>
-            معاينة مجانية
-          </p>
-          <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">نحدد السعر قبل يوم النقل، دون أي التزام.</p>
+        <div class="rounded-2xl border border-brand-100 bg-gradient-to-b from-brand-50/60 to-white p-6 shadow-xs transition-all hover:border-brand-300 hover:shadow-card">
+          <div class="icon-box-gold mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z"/></svg>
+          </div>
+          <p class="font-extrabold text-slate-900 text-lg">معاينة مجانية</p>
+          <p class="mt-1.5 text-[15px] text-slate-600 leading-relaxed">نحدد السعر قبل يوم النقل، دون أي التزام.</p>
         </div>
-        <div class="group p-6 transition-colors hover:bg-white/80 rounded-2xl">
-          <p class="font-bold text-slate-900 text-lg flex items-center gap-2">
-            <span class="h-2 w-2 rounded-full bg-brand-600"></span>
-            24 ساعة، 7 أيام
-          </p>
-          <p class="mt-1 text-[15px] text-slate-600 leading-relaxed">نرد في أي وقت، ونحضر في نفس اليوم.</p>
+        <div class="rounded-2xl border border-brand-100 bg-gradient-to-b from-brand-50/60 to-white p-6 shadow-xs transition-all hover:border-brand-300 hover:shadow-card">
+          <div class="icon-box-gold mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <p class="font-extrabold text-slate-900 text-lg">24 ساعة، 7 أيام</p>
+          <p class="mt-1.5 text-[15px] text-slate-600 leading-relaxed">نرد في أي وقت، ونحضر في نفس اليوم.</p>
         </div>
       </div>
     </section>
 
     <!-- ===== الخدمات ===== -->
     <section class="section container-site" aria-labelledby="services-title">
-      <h2 id="services-title" class="section-title">خدمات نقل العفش في جدة</h2>
-      <p class="section-lead">اطلب النقلة كاملة من التغليف حتى التركيب، أو اختر الخدمة التي تحتاجها فقط.</p>
-      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <article class="card">
-          <h3><a href="/services/moving-furniture-jeddah/" class="card-link">نقل عفش داخل جدة</a></h3>
-          <p class="mt-2">نقل كامل للشقق والفلل بين أحياء جدة: فك وتغليف وتحميل وتركيب، في يوم واحد غالباً.</p>
+      <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between mb-10">
+        <div>
+          <h2 id="services-title" class="section-title">خدمات نقل العفش في جدة</h2>
+          <p class="section-lead mb-0">اطلب النقلة كاملة من التغليف حتى التركيب، أو اختر الخدمة التي تحتاجها فقط.</p>
+        </div>
+        <a href="/services/" class="btn-outline font-bold shrink-0 self-start">جميع الخدمات ←</a>
+      </div>
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="card-featured sm:col-span-2 lg:col-span-2 grid gap-6 md:grid-cols-12 md:items-center">
+          <div class="md:col-span-7">
+            <div class="icon-box mb-4">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/></svg>
+            </div>
+            <h3 class="text-xl"><a href="/services/moving-furniture-jeddah/" class="card-link">نقل عفش داخل جدة</a></h3>
+            <p class="mt-2.5 text-[15.5px] leading-7 text-slate-600">نقل كامل للشقق والفلل بين أحياء جدة: فك وتغليف وتحميل وتركيب، في يوم واحد غالباً.</p>
+          </div>
+          <div class="md:col-span-5">
+            <img src="/assets/images/work/athath-shaqqa-jahiz-lil-naql.webp" alt="أثاث شقة مغلف وجاهز للنقل داخل جدة" width="600" height="450" loading="lazy" decoding="async" class="aspect-[4/3] w-full rounded-xl object-cover border border-brand-200/60 shadow-xs">
+          </div>
         </article>
         <article class="card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085"/></svg>
+          </div>
           <h3><a href="/services/dismantling-assembly/" class="card-link">فك وتركيب الأثاث</a></h3>
           <p class="mt-2">نجار متخصص لغرف النوم والدواليب والمطابخ، مع ترقيم القطع وحفظ براغي كل قطعة.</p>
         </article>
         <article class="card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg>
+          </div>
           <h3><a href="/services/packing/" class="card-link">تغليف العفش</a></h3>
           <p class="mt-2">نايلون فقاعي للزجاج والشاشات، وكراتين للأغراض الصغيرة، واسترتش للكنب والمراتب.</p>
         </article>
         <article class="card">
+          <div class="icon-box-gold mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"/></svg>
+          </div>
           <h3><a href="/services/storage/" class="card-link">تخزين العفش</a></h3>
           <p class="mt-2">مستودع في جدة لتخزين الأثاث مؤقتاً حين لا يكون البيت الجديد جاهزاً.</p>
         </article>
         <article class="card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25"/></svg>
+          </div>
           <h3><a href="/services/dyna/" class="card-link">دينا ولوري</a></h3>
           <p class="mt-2">دينا مغلقة للنقلات المتوسطة، ولوري للفلل والكميات الكبيرة، مع عمال أو بدونهم.</p>
         </article>
         <article class="card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"/></svg>
+          </div>
           <h3><a href="/services/office-moving/" class="card-link">نقل المكاتب والشركات</a></h3>
           <p class="mt-2">نقل بعد الدوام أو في عطلة نهاية الأسبوع، مع ترتيب الأثاث والملفات حسب الأقسام.</p>
         </article>
         <article class="card">
+          <div class="icon-box-gold mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
+          </div>
           <h3><a href="/services/kitchen-dismantling/" class="card-link">فك وتركيب المطابخ</a></h3>
           <p class="mt-2">ننقل مطبخك مع العفش: فك وترقيم للخزائن، ثم تركيب بالميزان في بيتك الجديد.</p>
         </article>
         <article class="card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5m8.25 3v6.75m0 0l-3-3m3 3l3-3M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>
+          </div>
           <h3><a href="/services/ikea-assembly/" class="card-link">تركيب أثاث ايكيا</a></h3>
           <p class="mt-2">دواليب وأسرّة ومكاتب من ايكيا وهوم سنتر، مع التثبيت على الجدار للأمان.</p>
         </article>
         <article class="card">
+          <div class="icon-box mb-4">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"/></svg>
+          </div>
           <h3><a href="/services/cleaning/" class="card-link">تنظيف الشقق</a></h3>
           <p class="mt-2">تنظيف البيت الجديد قبل دخول العفش، والقديم قبل تسليمه للمالك.</p>
         </article>
       </div>
-      <p class="mt-10"><a href="/services/" class="btn-outline font-bold">جميع الخدمات ←</a></p>
     </section>
 
     <!-- ===== لماذا نحن ===== -->
-    <section class="section border-t border-slate-200" aria-labelledby="why-title">
+    <section class="section border-t border-slate-200 bg-slate-50/70" aria-labelledby="why-title">
       <div class="container-site">
-        <h2 id="why-title" class="section-title">ما الذي يميز الأميرة إكسبريس؟</h2>
-        <p class="section-lead">بدلاً من كلمة «الأفضل»، هذه تفاصيل يمكنك التحقق منها بنفسك يوم النقل.</p>
-        <div class="grid gap-x-8 gap-y-6 md:grid-cols-2">
-          <div class="feature">
-            <h3><a href="/services/dyna/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">سيارات مغلقة</a></h3>
-            <p>ننقل <a href="/services/dyna/">بدينا مغلقة ولوري</a>، فيبقى العفش محمياً من الغبار والشمس والمطر، خصوصاً في النقل بين المدن.</p>
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div class="lg:col-span-5 lg:sticky lg:top-24">
+            <h2 id="why-title" class="section-title">ما الذي يميز الأميرة إكسبريس؟</h2>
+            <p class="section-lead mb-6">بدلاً من كلمة «الأفضل»، هذه تفاصيل يمكنك التحقق منها بنفسك يوم النقل.</p>
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+              <img src="/assets/images/team-packing.webp" alt="فريق الأميرة إكسبريس أثناء تغليف الأثاث بعناية" width="1200" height="800" loading="lazy" decoding="async" class="aspect-[16/10] w-full rounded-2xl border border-slate-200 object-cover shadow-card">
+              <img src="/assets/images/warehouse-storage.webp" alt="مستودع تخزين العفش بجدة من الأميرة إكسبريس" width="1200" height="800" loading="lazy" decoding="async" class="aspect-[16/10] w-full rounded-2xl border border-slate-200 object-cover shadow-card">
+            </div>
           </div>
-          <div class="feature">
-            <h3><a href="/services/dismantling-assembly/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">نجار متخصص</a></h3>
-            <p>غرف النوم والدواليب والمطابخ يفكها ويركبها <a href="/services/dismantling-assembly/">نجار فك وتركيب متخصص</a>، فلا تتلف المفصلات ولا فتحات البراغي.</p>
-          </div>
-          <div class="feature">
-            <h3><a href="/services/packing/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">مواد تغليف مناسبة لكل قطعة</a></h3>
-            <p>نايلون فقاعي للقطع القابلة للكسر، وكراتين قوية، واسترتش ضمن <a href="/services/packing/">خدمة تغليف العفش</a>. ويُكتب على كل كرتون محتواه والغرفة التي يذهب إليها.</p>
-          </div>
-          <div class="feature">
-            <h3><a href="/routes/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">تركيب في المدينة الجديدة</a></h3>
-            <p>عند الانتقال إلى <a href="/routes/jeddah-to-riyadh/">الرياض</a> أو <a href="/routes/jeddah-to-dammam/">الدمام</a> أو أي مدينة ضمن <a href="/routes/">النقل بين المدن</a>، يفك فريقنا الأثاث في جدة ويركبه هناك.</p>
-          </div>
-          <div class="feature">
-            <h3><a href="/services/storage/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">مستودع تخزين في جدة</a></h3>
-            <p>إذا كانت هناك فترة بين تسليم البيت القديم واستلام الجديد، نوفر <a href="/services/storage/">تخزين عفش في مستودعنا بجدة</a> وننقله حين تكون جاهزاً.</p>
-          </div>
-          <div class="feature">
-            <h3><a href="/prices/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">سعر واضح ودفع مرن</a></h3>
-            <p>يُحدد السعر بعد المعاينة وقبل يوم النقل، ويمكنك الدفع نقداً أو بتحويل بنكي. راجع <a href="/prices/">تفاصيل الأسعار والحاسبة</a>.</p>
+          <div class="lg:col-span-7 grid gap-5 sm:grid-cols-2">
+            <div class="feature">
+              <div class="icon-box mb-3">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25"/></svg>
+              </div>
+              <h3><a href="/services/dyna/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">سيارات مغلقة</a></h3>
+              <p>ننقل <a href="/services/dyna/">بدينا مغلقة ولوري</a>، فيبقى العفش محمياً من الغبار والشمس والمطر، خصوصاً في النقل بين المدن.</p>
+            </div>
+            <div class="feature">
+              <div class="icon-box mb-3">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63"/></svg>
+              </div>
+              <h3><a href="/services/dismantling-assembly/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">نجار متخصص</a></h3>
+              <p>غرف النوم والدواليب والمطابخ يفكها ويركبها <a href="/services/dismantling-assembly/">نجار فك وتركيب متخصص</a>، فلا تتلف المفصلات ولا فتحات البراغي.</p>
+            </div>
+            <div class="feature">
+              <div class="icon-box mb-3">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg>
+              </div>
+              <h3><a href="/services/packing/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">مواد تغليف مناسبة لكل قطعة</a></h3>
+              <p>نايلون فقاعي للقطع القابلة للكسر، وكراتين قوية، واسترتش ضمن <a href="/services/packing/">خدمة تغليف العفش</a>. ويُكتب على كل كرتون محتواه والغرفة التي يذهب إليها.</p>
+            </div>
+            <div class="feature">
+              <div class="icon-box mb-3">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z"/></svg>
+              </div>
+              <h3><a href="/routes/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">تركيب في المدينة الجديدة</a></h3>
+              <p>عند الانتقال إلى <a href="/routes/jeddah-to-riyadh/">الرياض</a> أو <a href="/routes/jeddah-to-dammam/">الدمام</a> أو أي مدينة ضمن <a href="/routes/">النقل بين المدن</a>، يفك فريقنا الأثاث في جدة ويركبه هناك.</p>
+            </div>
+            <div class="feature">
+              <div class="icon-box-gold mb-3">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75"/></svg>
+              </div>
+              <h3><a href="/services/storage/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">مستودع تخزين في جدة</a></h3>
+              <p>إذا كانت هناك فترة بين تسليم البيت القديم واستلام الجديد، نوفر <a href="/services/storage/">تخزين عفش في مستودعنا بجدة</a> وننقله حين تكون جاهزاً.</p>
+            </div>
+            <div class="feature">
+              <div class="icon-box-gold mb-3">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"/></svg>
+              </div>
+              <h3><a href="/prices/" class="text-slate-900 no-underline hover:text-brand-700 hover:underline">سعر واضح ودفع مرن</a></h3>
+              <p>يُحدد السعر بعد المعاينة وقبل يوم النقل، ويمكنك الدفع نقداً أو بتحويل بنكي. راجع <a href="/prices/">تفاصيل الأسعار والحاسبة</a>.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===== من أعمالنا (صور حقيقية) ===== -->
-    <section class="section border-t border-slate-200 bg-slate-50/50" aria-labelledby="gallery-title">
+    <section class="section border-t border-slate-200 bg-white" aria-labelledby="gallery-title">
       <div class="container-site">
         <h2 id="gallery-title" class="section-title">من أعمالنا في نقل العفش بجدة</h2>
         <p class="section-lead">صور حقيقية من نقلات نفذها فريقنا: تغليف، وفك، وترقيم، وتحميل في سيارات مغلقة.</p>
-        <div class="grid gap-6 md:grid-cols-3">
-          <figure class="card overflow-hidden p-0">
-            <img src="/assets/images/work/tahmeel-afsh-sayyara-mughlaqa.webp" alt="عفش مغلف ومرصوص داخل سيارة نقل مغلقة" width="480" height="640" loading="lazy" decoding="async" class="aspect-[3/2] w-full object-cover">
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-gallery>
+          <figure class="card group overflow-hidden p-0">
+            <div class="overflow-hidden">
+              <img src="/assets/images/work/tahmeel-afsh-sayyara-mughlaqa.webp" alt="عفش مغلف ومرصوص داخل سيارة نقل مغلقة" width="480" height="640" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
             <figcaption class="p-5">
               <h3 class="text-base font-bold text-slate-900">تحميل في سيارات مغلقة</h3>
               <p class="mt-1 text-sm text-slate-600">العفش مغلف ومرصوص داخل سيارة مغلقة تحميه من الشمس والغبار.</p>
             </figcaption>
           </figure>
-          <figure class="card overflow-hidden p-0">
-            <img src="/assets/images/work/majlis-villa-mughallaf.webp" alt="كنب مجلس فاخر مغلف بالاسترتش داخل فيلا قبل نقله" width="960" height="1100" loading="lazy" decoding="async" class="aspect-[3/2] w-full object-cover">
+          <figure class="card group overflow-hidden p-0">
+            <div class="overflow-hidden">
+              <img src="/assets/images/work/majlis-villa-mughallaf.webp" alt="كنب مجلس فاخر مغلف بالاسترتش داخل فيلا قبل نقله" width="960" height="1100" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
             <figcaption class="p-5">
               <h3 class="text-base font-bold text-slate-900">تغليف كامل للمجالس والكنب</h3>
               <p class="mt-1 text-sm text-slate-600">استرتش يغطي كل قطعة ليحميها من الخدش والأوساخ والرطوبة.</p>
             </figcaption>
           </figure>
-          <figure class="card overflow-hidden p-0">
-            <img src="/assets/images/work/ghurfat-nawm-mafkuka-mughallafa.webp" alt="غرفة نوم بعد فك الدولاب والسرير وتغليف القطع" width="900" height="1200" loading="lazy" decoding="async" class="aspect-[3/2] w-full object-cover">
+          <figure class="card group overflow-hidden p-0">
+            <div class="overflow-hidden">
+              <img src="/assets/images/work/ghurfat-nawm-mafkuka-mughallafa.webp" alt="غرفة نوم بعد فك الدولاب والسرير وتغليف القطع" width="900" height="1200" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
             <figcaption class="p-5">
               <h3 class="text-base font-bold text-slate-900">فك غرف النوم والدواليب</h3>
               <p class="mt-1 text-sm text-slate-600">نفك الدواليب والأسرّة ونغلف كل لوح على حدة قبل الحمل.</p>
             </figcaption>
           </figure>
-          <figure class="card overflow-hidden p-0">
-            <img src="/assets/images/work/karasi-sufra-murqqama.webp" alt="كراسي سفرة مغلفة وعليها أرقام لترتيبها بعد النقل" width="960" height="1100" loading="lazy" decoding="async" class="aspect-[3/2] w-full object-cover">
+          <figure class="card group overflow-hidden p-0">
+            <div class="overflow-hidden">
+              <img src="/assets/images/work/karasi-sufra-murqqama.webp" alt="كراسي سفرة مغلفة وعليها أرقام لترتيبها بعد النقل" width="960" height="1100" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
             <figcaption class="p-5">
               <h3 class="text-base font-bold text-slate-900">ترقيم القطع قبل النقل</h3>
               <p class="mt-1 text-sm text-slate-600">ملصقات مرقمة على القطع لتعود كل قطعة إلى مكانها بسرعة.</p>
             </figcaption>
           </figure>
-          <figure class="card overflow-hidden p-0">
-            <img src="/assets/images/work/qaat-villa-athath-mughallaf.webp" alt="قاعة فيلا واسعة بكامل أثاثها المغلف قبل النقل" width="1200" height="553" loading="lazy" decoding="async" class="aspect-[3/2] w-full object-cover">
+          <figure class="card group overflow-hidden p-0">
+            <div class="overflow-hidden">
+              <img src="/assets/images/work/qaat-villa-athath-mughallaf.webp" alt="قاعة فيلا واسعة بكامل أثاثها المغلف قبل النقل" width="1200" height="553" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
             <figcaption class="p-5">
               <h3 class="text-base font-bold text-slate-900">نقل الفلل</h3>
               <p class="mt-1 text-sm text-slate-600">نقلات كاملة لقاعات ومجالس الفلل بأثاثها الفاخر.</p>
             </figcaption>
           </figure>
-          <figure class="card overflow-hidden p-0">
-            <img src="/assets/images/work/athath-mughallaf-lil-takhzeen.webp" alt="ألواح أثاث ومراتب مغلفة ومرصوصة بعناية للتخزين" width="675" height="1200" loading="lazy" decoding="async" class="aspect-[3/2] w-full object-cover">
+          <figure class="card group overflow-hidden p-0">
+            <div class="overflow-hidden">
+              <img src="/assets/images/work/athath-mughallaf-lil-takhzeen.webp" alt="ألواح أثاث ومراتب مغلفة ومرصوصة بعناية للتخزين" width="675" height="1200" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
             <figcaption class="p-5">
               <h3 class="text-base font-bold text-slate-900">تغليف العفش للتخزين</h3>
               <p class="mt-1 text-sm text-slate-600">نغلف العفش ونرتبه بعناية قبل تخزينه لحمايته من الرطوبة والغبار.</p>
@@ -459,43 +586,81 @@
       </div>
     </section>
 
-    <!-- ===== الخطوات ===== -->
-    <section class="section border-t border-slate-200" aria-labelledby="steps-title">
+    <!-- ===== الخطوات (Timeline) ===== -->
+    <section class="section border-t border-slate-200 bg-slate-50/70" aria-labelledby="steps-title">
       <div class="container-site">
         <h2 id="steps-title" class="section-title">كيف تتم النقلة؟</h2>
         <p class="section-lead">خمس خطوات من أول تواصل حتى تركيب آخر قطعة في بيتك الجديد.</p>
-        <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-          <li class="card p-5 border border-slate-200/80 bg-white transition-all hover:border-brand-200 hover:shadow-card"><span class="step-num">1</span><h3 class="mt-4 text-base font-bold">التواصل</h3><p class="mt-1 text-[15px] text-slate-600">اتصال أو واتساب في أي وقت، مع صور للعفش إن أمكن.</p></li>
-          <li class="card p-5 border border-slate-200/80 bg-white transition-all hover:border-brand-200 hover:shadow-card"><span class="step-num">2</span><h3 class="mt-4 text-base font-bold">المعاينة والسعر</h3><p class="mt-1 text-[15px] text-slate-600">معاينة مجانية نقدّر فيها الكمية والدور والمصعد، ونتفق على السعر.</p></li>
-          <li class="card p-5 border border-slate-200/80 bg-white transition-all hover:border-brand-200 hover:shadow-card"><span class="step-num">3</span><h3 class="mt-4 text-base font-bold">التغليف والفك</h3><p class="mt-1 text-[15px] text-slate-600">تغليف كل قطعة بالمادة المناسبة، وفك الأثاث مع ترقيم القطع.</p></li>
-          <li class="card p-5 border border-slate-200/80 bg-white transition-all hover:border-brand-200 hover:shadow-card"><span class="step-num">4</span><h3 class="mt-4 text-base font-bold">النقل</h3><p class="mt-1 text-[15px] text-slate-600">تحميل مرتب ومثبت داخل سيارة مغلقة، في وقت يتجنب الزحام.</p></li>
-          <li class="card p-5 border border-slate-200/80 bg-white transition-all hover:border-brand-200 hover:shadow-card"><span class="step-num">5</span><h3 class="mt-4 text-base font-bold">التركيب والترتيب</h3><p class="mt-1 text-[15px] text-slate-600">تركيب الأثاث ووضع كل كرتون في غرفته، ثم المراجعة معك.</p></li>
-        </ol>
+        <div class="relative">
+          <div class="pointer-events-none hidden lg:block absolute top-5 inset-x-10 h-0.5 bg-gradient-to-r from-brand-200 via-brand-400 to-gold-400" aria-hidden="true"></div>
+          <ol class="relative grid gap-5 lg:grid-cols-5">
+            <li class="card relative p-5 border border-slate-200/90 bg-white">
+              <div class="flex items-center justify-between">
+                <span class="step-num relative z-10 ring-4 ring-white">1</span>
+                <svg class="h-5 w-5 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              </div>
+              <h3 class="mt-4 text-base font-bold">التواصل</h3>
+              <p class="mt-1.5 text-[14.5px] text-slate-600">اتصال أو واتساب في أي وقت، مع صور للعفش إن أمكن.</p>
+            </li>
+            <li class="card relative p-5 border border-slate-200/90 bg-white">
+              <div class="flex items-center justify-between">
+                <span class="step-num relative z-10 ring-4 ring-white">2</span>
+                <svg class="h-5 w-5 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664"/></svg>
+              </div>
+              <h3 class="mt-4 text-base font-bold">المعاينة والسعر</h3>
+              <p class="mt-1.5 text-[14.5px] text-slate-600">معاينة مجانية نقدّر فيها الكمية والدور والمصعد، ونتفق على السعر.</p>
+            </li>
+            <li class="card relative p-5 border border-slate-200/90 bg-white">
+              <div class="flex items-center justify-between">
+                <span class="step-num relative z-10 ring-4 ring-white">3</span>
+                <svg class="h-5 w-5 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg>
+              </div>
+              <h3 class="mt-4 text-base font-bold">التغليف والفك</h3>
+              <p class="mt-1.5 text-[14.5px] text-slate-600">تغليف كل قطعة بالمادة المناسبة، وفك الأثاث مع ترقيم القطع.</p>
+            </li>
+            <li class="card relative p-5 border border-slate-200/90 bg-white">
+              <div class="flex items-center justify-between">
+                <span class="step-num relative z-10 ring-4 ring-white">4</span>
+                <svg class="h-5 w-5 text-brand-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193"/></svg>
+              </div>
+              <h3 class="mt-4 text-base font-bold">النقل</h3>
+              <p class="mt-1.5 text-[14.5px] text-slate-600">تحميل مرتب ومثبت داخل سيارة مغلقة، في وقت يتجنب الزحام.</p>
+            </li>
+            <li class="card relative p-5 border border-slate-200/90 bg-white">
+              <div class="flex items-center justify-between">
+                <span class="step-num relative z-10 ring-4 ring-white">5</span>
+                <svg class="h-5 w-5 text-gold-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <h3 class="mt-4 text-base font-bold">التركيب والترتيب</h3>
+              <p class="mt-1.5 text-[14.5px] text-slate-600">تركيب الأثاث ووضع كل كرتون في غرفته، ثم المراجعة معك.</p>
+            </li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <!-- ===== الأسعار ===== -->
     <section class="section relative overflow-hidden bg-gradient-to-br from-brand-950 via-brand-900 to-[#1f0914] text-white" aria-labelledby="prices-title">
-      <div class="pointer-events-none absolute -bottom-32 start-0 h-80 w-80 rounded-full bg-gold-500/10 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-32 start-0 h-80 w-80 rounded-full bg-gold-500/15 blur-3xl" aria-hidden="true"></div>
       <div class="container-site relative grid gap-10 lg:grid-cols-2 lg:items-center">
         <div>
           <h2 id="prices-title" class="section-title text-white">كم سعر نقل العفش في جدة؟</h2>
           <p class="text-lg text-brand-100 leading-relaxed">
-            تبدأ أسعارنا من <strong class="inline-flex items-center rounded-lg bg-gold-400/20 px-2.5 py-0.5 text-gold-300 font-extrabold border border-gold-400/30">250 ريال</strong>، ويتحدد السعر النهائي بعد المعاينة المجانية حسب كمية العفش والمسافة. فلا يوجد سعر واحد يناسب كل البيوت؛ الشقة في الدور الأرضي تختلف عن شقة بنفس المساحة في الدور السابع دون مصعد.
+            تبدأ أسعارنا من <strong class="inline-flex items-center rounded-xl bg-gold-400/20 px-3 py-0.5 text-gold-300 font-extrabold border border-gold-400/35">250 ريال</strong>، ويتحدد السعر النهائي بعد المعاينة المجانية حسب كمية العفش والمسافة. فلا يوجد سعر واحد يناسب كل البيوت؛ الشقة في الدور الأرضي تختلف عن شقة بنفس المساحة في الدور السابع دون مصعد.
           </p>
           <a href="/prices/" class="btn-gold mt-8 inline-flex">تفاصيل الأسعار والحاسبة</a>
         </div>
-        <div class="rounded-2xl bg-white/10 p-7 ring-1 ring-white/15 backdrop-blur-md shadow-2xl">
-          <h3 class="text-white text-xl font-bold flex items-center gap-2">
-            <span class="inline-block h-2 w-2 rounded-full bg-gold-400"></span>
+        <div class="rounded-3xl bg-white/10 p-7 sm:p-8 ring-1 ring-white/15 backdrop-blur-md shadow-2xl">
+          <h3 class="text-white text-xl font-bold flex items-center gap-2.5">
+            <span class="inline-block h-2.5 w-2.5 rounded-full bg-gold-400"></span>
             العوامل التي تؤثر على السعر
           </h3>
-          <ul class="mt-5 space-y-3.5 text-[15px] text-brand-100">
-            <li class="flex items-center gap-2.5"><span class="text-gold-400 font-bold">•</span>حجم العفش وعدد الغرف والقطع الثقيلة</li>
-            <li class="flex items-center gap-2.5"><span class="text-gold-400 font-bold">•</span>رقم الدور، ووجود مصعد في البيتين</li>
-            <li class="flex items-center gap-2.5"><span class="text-gold-400 font-bold">•</span>المسافة: داخل جدة أو إلى مدينة أخرى</li>
-            <li class="flex items-center gap-2.5"><span class="text-gold-400 font-bold">•</span>الفك والتركيب والتغليف والتخزين</li>
-            <li class="flex items-center gap-2.5"><span class="text-gold-400 font-bold">•</span>التوقيت: نهاية الشهر والإجازات أكثر ازدحاماً</li>
+          <ul class="mt-6 space-y-3.5 text-[15px] text-brand-100">
+            <li class="flex items-center gap-3"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg>حجم العفش وعدد الغرف والقطع الثقيلة</li>
+            <li class="flex items-center gap-3"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18"/></svg>رقم الدور، ووجود مصعد في البيتين</li>
+            <li class="flex items-center gap-3"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>المسافة: داخل جدة أو إلى مدينة أخرى</li>
+            <li class="flex items-center gap-3"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877"/></svg>الفك والتركيب والتغليف والتخزين</li>
+            <li class="flex items-center gap-3"><svg class="h-5 w-5 shrink-0 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>التوقيت: نهاية الشهر والإجازات أكثر ازدحاماً</li>
           </ul>
         </div>
       </div>
@@ -504,15 +669,26 @@
     <!-- ===== الأحياء ===== -->
     <section class="section" aria-labelledby="areas-title">
       <div class="container-site">
-        <h2 id="areas-title" class="section-title">نقل عفش في جميع أحياء جدة</h2>
-        <p class="section-lead">لكل منطقة في جدة طبيعتها، ونجهز النقلة على أساسها.</p>
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between mb-8">
+          <div>
+            <h2 id="areas-title" class="section-title">نقل عفش في جميع أحياء جدة</h2>
+            <p class="section-lead mb-0">لكل منطقة في جدة طبيعتها، ونجهز النقلة على أساسها.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="تصفية أحياء جدة حسب المنطقة" data-area-tabs>
+            <button type="button" class="area-tab" role="tab" aria-selected="true" data-area-tab="all">الكل</button>
+            <button type="button" class="area-tab" role="tab" aria-selected="false" data-area-tab="north">شمال جدة</button>
+            <button type="button" class="area-tab" role="tab" aria-selected="false" data-area-tab="center">وسط جدة</button>
+            <button type="button" class="area-tab" role="tab" aria-selected="false" data-area-tab="east">شرق جدة</button>
+            <button type="button" class="area-tab" role="tab" aria-selected="false" data-area-tab="south">جنوب جدة</button>
+          </div>
+        </div>
         <div class="grid gap-6 md:grid-cols-2">
-          <div class="card p-6 border border-slate-200/90 bg-white">
-            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
-              <span class="h-2 w-2 rounded-full bg-brand-600"></span>
+          <div class="card p-6 border border-slate-200/90 bg-white" data-area-panel="north">
+            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2.5">
+              <span class="icon-box h-8 w-8 rounded-lg text-sm">ش</span>
               شمال جدة
             </h3>
-            <p class="mt-1.5 text-[15px] text-slate-600">أبراج ومجمعات سكنية يتطلب كثير منها حجز المصعد أو تصريح دخول مسبق.</p>
+            <p class="mt-2 text-[15px] text-slate-600">أبراج ومجمعات سكنية يتطلب كثير منها حجز المصعد أو تصريح دخول مسبق.</p>
             <ul class="area-list">
               <li><a href="/areas/obhur-al-shamaliyah/">أبحر الشمالية</a></li>
               <li><a href="/areas/al-hamdaniyah/">الحمدانية</a></li>
@@ -540,12 +716,12 @@
               <li><a href="/areas/al-rayyan/">الريان</a></li>
             </ul>
           </div>
-          <div class="card p-6 border border-slate-200/90 bg-white">
-            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
-              <span class="h-2 w-2 rounded-full bg-brand-600"></span>
+          <div class="card p-6 border border-slate-200/90 bg-white" data-area-panel="center">
+            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2.5">
+              <span class="icon-box h-8 w-8 rounded-lg text-sm">و</span>
               وسط جدة
             </h3>
-            <p class="mt-1.5 text-[15px] text-slate-600">أحياء قديمة وشوارع ضيقة، تناسبها الدينا والفك الكامل للأثاث.</p>
+            <p class="mt-2 text-[15px] text-slate-600">أحياء قديمة وشوارع ضيقة، تناسبها الدينا والفك الكامل للأثاث.</p>
             <ul class="area-list">
               <li><a href="/areas/al-aziziyah/">العزيزية</a></li>
               <li><a href="/areas/al-sharafiyah/">الشرفية</a></li>
@@ -560,12 +736,12 @@
               <li>البلد</li><li>الكندرة</li><li>البغدادية</li><li>الرويس</li><li>الحمراء</li>
             </ul>
           </div>
-          <div class="card p-6 border border-slate-200/90 bg-white">
-            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
-              <span class="h-2 w-2 rounded-full bg-brand-600"></span>
+          <div class="card p-6 border border-slate-200/90 bg-white" data-area-panel="east">
+            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2.5">
+              <span class="icon-box-gold h-8 w-8 rounded-lg text-sm">ق</span>
               شرق جدة
             </h3>
-            <p class="mt-1.5 text-[15px] text-slate-600">أحياء ممتدة وعائلات كبيرة، ونختار توقيتاً يتجنب ازدحام الطرق الرئيسية.</p>
+            <p class="mt-2 text-[15px] text-slate-600">أحياء ممتدة وعائلات كبيرة، ونختار توقيتاً يتجنب ازدحام الطرق الرئيسية.</p>
             <ul class="area-list">
               <li><a href="/areas/al-sulaymaniyah/">السليمانية</a></li>
               <li><a href="/areas/al-naseem/">النسيم</a></li>
@@ -576,12 +752,12 @@
               <li>الأمير فواز</li><li>الحرازات</li><li>المنتزهات</li><li>الواحة</li>
             </ul>
           </div>
-          <div class="card p-6 border border-slate-200/90 bg-white">
-            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
-              <span class="h-2 w-2 rounded-full bg-brand-600"></span>
+          <div class="card p-6 border border-slate-200/90 bg-white" data-area-panel="south">
+            <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2.5">
+              <span class="icon-box-gold h-8 w-8 rounded-lg text-sm">ج</span>
               جنوب جدة
             </h3>
-            <p class="mt-1.5 text-[15px] text-slate-600">مشاريع سكنية حديثة وشوارع واسعة، مناسبة للوري والكميات الكبيرة.</p>
+            <p class="mt-2 text-[15px] text-slate-600">مشاريع سكنية حديثة وشوارع واسعة، مناسبة للوري والكميات الكبيرة.</p>
             <ul class="area-list">
               <li><a href="/areas/al-sanabel/">السنابل</a></li>
               <li><a href="/areas/madain-al-fahd/">مدائن الفهد</a></li>
@@ -596,84 +772,102 @@
     </section>
 
     <!-- ===== المدن ===== -->
-    <section class="section border-t border-slate-200" aria-labelledby="routes-title">
+    <section class="section border-t border-slate-200 bg-slate-50/70" aria-labelledby="routes-title">
       <div class="container-site">
         <h2 id="routes-title" class="section-title">نقل عفش من جدة إلى مدن المملكة</h2>
         <p class="section-lead">بسيارات مغلقة، مع الفك في جدة والتركيب في المدينة التي تنتقل إليها. المسافات تقريبية.</p>
-        <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          <li><a href="/routes/jeddah-to-makkah/" class="route-card"><span>مكة المكرمة</span><span class="text-sm text-slate-500">80 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-taif/" class="route-card"><span>الطائف</span><span class="text-sm text-slate-500">170 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-yanbu/" class="route-card"><span>ينبع</span><span class="text-sm text-slate-500">330 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-madinah/" class="route-card"><span>المدينة المنورة</span><span class="text-sm text-slate-500">420 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-riyadh/" class="route-card"><span>الرياض</span><span class="text-sm text-slate-500">950 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-dammam/" class="route-card"><span>الدمام</span><span class="text-sm text-slate-500">1,350 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-rabigh/" class="route-card"><span>رابغ</span><span class="text-sm text-slate-500">150 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-baha/" class="route-card"><span>الباحة</span><span class="text-sm text-slate-500">400 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-abha/" class="route-card"><span>أبها وخميس مشيط</span><span class="text-sm text-slate-500">650 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-jazan/" class="route-card"><span>جازان</span><span class="text-sm text-slate-500">700 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-hail/" class="route-card"><span>حائل</span><span class="text-sm text-slate-500">900 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-najran/" class="route-card"><span>نجران</span><span class="text-sm text-slate-500">900 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-qassim/" class="route-card"><span>القصيم وبريدة</span><span class="text-sm text-slate-500">950 كم</span></a></li>
-          <li><a href="/routes/jeddah-to-tabuk/" class="route-card"><span>تبوك</span><span class="text-sm text-slate-500">1,000 كم</span></a></li>
+        <ul class="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+          <li><a href="/routes/jeddah-to-makkah/" class="route-card"><span>مكة المكرمة</span><span class="text-sm">80 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-taif/" class="route-card"><span>الطائف</span><span class="text-sm">170 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-yanbu/" class="route-card"><span>ينبع</span><span class="text-sm">330 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-madinah/" class="route-card"><span>المدينة المنورة</span><span class="text-sm">420 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-riyadh/" class="route-card"><span>الرياض</span><span class="text-sm">950 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-dammam/" class="route-card"><span>الدمام</span><span class="text-sm">1,350 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-rabigh/" class="route-card"><span>رابغ</span><span class="text-sm">150 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-baha/" class="route-card"><span>الباحة</span><span class="text-sm">400 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-abha/" class="route-card"><span>أبها وخميس مشيط</span><span class="text-sm">650 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-jazan/" class="route-card"><span>جازان</span><span class="text-sm">700 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-hail/" class="route-card"><span>حائل</span><span class="text-sm">900 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-najran/" class="route-card"><span>نجران</span><span class="text-sm">900 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-qassim/" class="route-card"><span>القصيم وبريدة</span><span class="text-sm">950 كم</span></a></li>
+          <li><a href="/routes/jeddah-to-tabuk/" class="route-card"><span>تبوك</span><span class="text-sm">1,000 كم</span></a></li>
         </ul>
         <h3 class="mt-10 text-lg font-bold text-slate-900">ومن مدن المملكة إلى جدة</h3>
-        <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          <li><a href="/routes/riyadh-to-jeddah/" class="route-card"><span>من الرياض إلى جدة</span><span class="text-sm text-slate-500">950 كم</span></a></li>
-          <li><a href="/routes/makkah-to-jeddah/" class="route-card"><span>من مكة إلى جدة</span><span class="text-sm text-slate-500">80 كم</span></a></li>
-          <li><a href="/routes/madinah-to-jeddah/" class="route-card"><span>من المدينة إلى جدة</span><span class="text-sm text-slate-500">420 كم</span></a></li>
+        <ul class="mt-4 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+          <li><a href="/routes/riyadh-to-jeddah/" class="route-card"><span>من الرياض إلى جدة</span><span class="text-sm">950 كم</span></a></li>
+          <li><a href="/routes/makkah-to-jeddah/" class="route-card"><span>من مكة إلى جدة</span><span class="text-sm">80 كم</span></a></li>
+          <li><a href="/routes/madinah-to-jeddah/" class="route-card"><span>من المدينة إلى جدة</span><span class="text-sm">420 كم</span></a></li>
         </ul>
         <p class="mt-10"><a href="/routes/" class="btn-outline font-bold">كل مسارات النقل بين المدن ←</a></p>
       </div>
     </section>
 
     <!-- ===== افضل / ارخص شركة نقل عفش بجدة ===== -->
-    <section class="section border-t border-slate-200" aria-labelledby="best-title">
+    <section class="section border-t border-slate-200 bg-white" aria-labelledby="best-title">
       <div class="container-site">
-        <div class="prose-ar">
-          <h2 id="best-title">كيف تعرف افضل شركة نقل عفش بجدة؟</h2>
-          <p>شركات نقل العفش في جدة كثيرة، وكلها تكتب «الأفضل» و«الأرخص». لكن الفرق الحقيقي بين شركات نقل الاثاث لا يظهر في الإعلان، بل في أربعة أسئلة اسألها لأي شركة قبل الحجز:</p>
-          <ol>
-            <li>هل السعر <strong>مكتوب ومفصل</strong> بعد معاينة، أم رقم شفهي قد يتغير عند الباب؟</li>
-            <li>هل السيارة <strong>مغلقة</strong>؟ وهل يوجد <strong>نجار</strong> للفك والتركيب؟</li>
-            <li>هل حُسب <strong>الدور والمصعد</strong> من البداية؟</li>
-            <li>ماذا يحدث إذا <strong>انكسرت قطعة</strong>؟</li>
-          </ol>
-          <p>الشركة التي تجيبك بوضوح عن هذه الأسئلة هي الأنسب لك، سواء اخترتنا أو اخترت غيرنا. وللتفصيل اقرأ <a href="/blog/choose-moving-company-jeddah/">كيف تختار شركة نقل عفش موثوقة في جدة</a>.</p>
-          <h3>وهل ارخص شركة نقل عفش بجدة هي الأوفر؟</h3>
-          <p>ليس دائماً. السعر المنخفض الذي يتضاعف يوم النقل، أو الذي يأتي على حساب أثاثك، هو الأغلى في النهاية. نقدم <a href="/services/cheap-furniture-moving/">ارخص نقل عفش بجدة</a> تختار فيه الخدمات التي تحتاجها فقط، بسعر واضح يبدأ من 250 ريال، ودون التنازل عن السيارة المغلقة وفك القطع الكبيرة. وتجد الأرقام التفصيلية في <a href="/prices/">اسعار نقل العفش بجدة</a>.</p>
+        <div class="rounded-3xl border border-slate-200/90 bg-slate-50/50 p-7 sm:p-10 md:p-12">
+          <div class="prose-ar">
+            <h2 id="best-title">كيف تعرف افضل شركة نقل عفش بجدة؟</h2>
+            <p>شركات نقل العفش في جدة كثيرة، وكلها تكتب «الأفضل» و«الأرخص». لكن الفرق الحقيقي بين شركات نقل الاثاث لا يظهر في الإعلان، بل في أربعة أسئلة اسألها لأي شركة قبل الحجز:</p>
+            <ol>
+              <li>هل السعر <strong>مكتوب ومفصل</strong> بعد معاينة، أم رقم شفهي قد يتغير عند الباب؟</li>
+              <li>هل السيارة <strong>مغلقة</strong>؟ وهل يوجد <strong>نجار</strong> للفك والتركيب؟</li>
+              <li>هل حُسب <strong>الدور والمصعد</strong> من البداية؟</li>
+              <li>ماذا يحدث إذا <strong>انكسرت قطعة</strong>؟</li>
+            </ol>
+            <p>الشركة التي تجيبك بوضوح عن هذه الأسئلة هي الأنسب لك، سواء اخترتنا أو اخترت غيرنا. وللتفصيل اقرأ <a href="/blog/choose-moving-company-jeddah/">كيف تختار شركة نقل عفش موثوقة في جدة</a>.</p>
+            <h3>وهل ارخص شركة نقل عفش بجدة هي الأوفر؟</h3>
+            <p>ليس دائماً. السعر المنخفض الذي يتضاعف يوم النقل، أو الذي يأتي على حساب أثاثك، هو الأغلى في النهاية. نقدم <a href="/services/cheap-furniture-moving/">ارخص نقل عفش بجدة</a> تختار فيه الخدمات التي تحتاجها فقط، بسعر واضح يبدأ من 250 ريال، ودون التنازل عن السيارة المغلقة وفك القطع الكبيرة. وتجد الأرقام التفصيلية في <a href="/prices/">اسعار نقل العفش بجدة</a>.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ===== نصائح ===== -->
-    <section class="section border-t border-slate-200" aria-labelledby="tips-title">
+    <section class="section border-t border-slate-200 bg-slate-50/70" aria-labelledby="tips-title">
       <div class="container-site">
-        <h2 id="tips-title" class="section-title">نصائح قبل يوم النقل في جدة</h2>
-        <p class="section-lead">أمور بسيطة توفر عليك الوقت والمال.</p>
-        <div class="grid gap-x-8 gap-y-6 md:grid-cols-2">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between mb-10">
+          <div>
+            <h2 id="tips-title" class="section-title">نصائح قبل يوم النقل في جدة</h2>
+            <p class="section-lead mb-0">أمور بسيطة توفر عليك الوقت والمال.</p>
+          </div>
+          <a href="/blog/" class="btn-outline font-bold shrink-0 self-start">جميع مقالات المدونة ←</a>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2">
           <div class="feature">
+            <div class="icon-box mb-3">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5"/></svg>
+            </div>
             <h3>احجز المصعد مبكراً</h3>
             <p>إذا كنت تسكن في برج أو عمارة لها إدارة، تواصل معهم قبل يومين على الأقل لمعرفة الوقت المسموح للنقل، وهل يطلبون تغطية جدران المصعد. راجع <a href="/blog/moving-checklist-jeddah/">قائمة تجهيز نقل العفش</a>.</p>
           </div>
           <div class="feature">
+            <div class="icon-box mb-3">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
             <h3>تجنب ساعات الذروة</h3>
             <p>يزدحم طريق الملك عبدالعزيز وشارع التحلية وطريق المدينة وقت الدوام وفي المساء. النقل في الصباح الباكر أسرع وأقل حرارة. اقرأ دليل <a href="/blog/best-time-to-move-jeddah/">أفضل وقت لنقل العفش في جدة</a>.</p>
           </div>
           <div class="feature">
+            <div class="icon-box-gold mb-3">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg>
+            </div>
             <h3>انتبه للرطوبة</h3>
             <p>رطوبة جدة تؤثر على الخشب والمراتب. لا تترك العفش المغلف بالنايلون طويلاً في مكان حار، وافتح التغليف بعد الوصول مباشرة، أو تعرف على <a href="/blog/choose-moving-company-jeddah/">كيف تختار شركة نقل عفش موثوقة</a>.</p>
           </div>
           <div class="feature">
+            <div class="icon-box-gold mb-3">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v18m10.5-18v18M6.75 12h10.5M6.75 7.5h10.5M6.75 16.5h10.5"/></svg>
+            </div>
             <h3>جهّز الثلاجة والغسالة</h3>
             <p>أفرغ الثلاجة وافصلها قبل النقل بيوم ليذوب الثلج، وأفرغ الغسالة من الماء. <a href="/blog/moving-fridge-washing-machine/">اقرأ الدليل الكامل</a>.</p>
           </div>
         </div>
-        <p class="mt-10"><a href="/blog/" class="btn-outline font-bold">جميع مقالات المدونة ←</a></p>
       </div>
     </section>
 
     <!-- ===== الأسئلة ===== -->
-    <section class="section border-t border-slate-200" aria-labelledby="faq-title">
+    <section class="section border-t border-slate-200 bg-white" aria-labelledby="faq-title">
       <div class="container-site max-w-3xl">
         <h2 id="faq-title" class="mb-6">أسئلة شائعة</h2>
         <div class="faq-list">
@@ -719,7 +913,7 @@
       <div class="cta-box">
         <h2 id="cta-title">جاهز للانتقال؟</h2>
         <p>الأميرة إكسبريس لنقل العفش بجدة — جدة، المملكة العربية السعودية. نخدم جميع أحياء جدة وننقل إلى كل مدن المملكة، ونرد عليك 24 ساعة طوال الأسبوع.</p>
-        <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <div class="relative mt-8 flex flex-col justify-center gap-3.5 sm:flex-row">
           <a href="tel:+966548437382" class="btn-primary" data-track="click_call">اتصل <span class="ltr-num">0548437382</span></a>
           <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%86%D9%82%D9%84%20%D8%B9%D9%81%D8%B4" class="btn-whatsapp" rel="noopener" data-track="click_whatsapp">راسلنا على واتساب</a>
         </div>
@@ -728,19 +922,29 @@
   </main>
 
   <!-- ======================= الفوتر (موحد) ======================= -->
-  <footer class="mt-20 bg-brand-950 text-brand-100">
+  <footer class="mt-20 border-t-2 border-gold-500/40 bg-brand-950 text-brand-100">
     <div class="container-site grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
       <!-- NAP — نفس الصيغة حرفياً في كل مكان -->
       <div>
-        <p class="mb-4 flex items-center gap-2 font-bold text-white">
-          <img src="/assets/images/logo/logo.svg" alt="" width="32" height="32" class="h-8 w-8" loading="lazy">
+        <p class="mb-4 flex items-center gap-2.5 font-extrabold text-white text-base">
+          <img src="/assets/images/logo/logo.svg" alt="" width="36" height="36" class="h-9 w-9" loading="lazy">
           الأميرة إكسبريس لنقل العفش بجدة
         </p>
-        <address class="space-y-2 text-[15px] not-italic text-brand-100">
+        <address class="space-y-2 text-[15px] not-italic text-brand-100/90 leading-relaxed">
           <p>جدة، المملكة العربية السعودية — نخدم كل أحياء جدة وننقل إلى جميع مدن المملكة</p>
           <p>جوال وواتساب: <a href="tel:+966548437382" class="ltr-num font-bold text-gold-300" data-track="click_call">0548437382</a></p>
           <p>متاحون 24 ساعة طوال أيام الأسبوع</p>
         </address>
+        <div class="mt-5 flex flex-wrap gap-2.5">
+          <a href="tel:+966548437382" class="btn-gold min-h-[40px] px-4 text-[13.5px]" data-track="click_call">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg>
+            اتصل <span class="ltr-num">0548437382</span>
+          </a>
+          <a href="https://wa.me/966548437382?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%86%D9%82%D9%84%20%D8%B9%D9%81%D8%B4" class="btn-whatsapp min-h-[40px] px-4 text-[13.5px]" rel="noopener" data-track="click_whatsapp">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zM20.5 3.5A11.8 11.8 0 002 17.7L.3 24l6.4-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.5-8.5z"/></svg>
+            واتساب
+          </a>
+        </div>
       </div>
 
       <div>
