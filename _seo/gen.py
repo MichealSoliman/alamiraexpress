@@ -157,10 +157,8 @@ def build(p):
     s = s[: m.start(2)] + schemas + s[m.start(3):]
 
     # ---------- nav current ----------
+    # التصميم الحالي لا يضع aria-current على القائمة، فنكتفي بإزالته من القالب
     s = s.replace(' aria-current="true"', "")
-    nav_target = {"area": "/areas/", "route": "/routes/", "blog": "/blog/"}.get(kind)
-    if nav_target:
-        s = s.replace(f'<a href="{nav_target}" class="nav-link">', f'<a href="{nav_target}" class="nav-link" aria-current="true">', 1)
 
     # ---------- breadcrumbs ----------
     bc = "\n".join(f'      <li><a href="{h}">{n}</a></li>' for n, h in [("الرئيسية", "/")] + p["crumbs"])
