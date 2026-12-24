@@ -70,6 +70,22 @@ for slug, name in pages.items():
     if s != o:
         wr(f, s); changed += 1
 
+# 3b) رابط «نقل شقق بجدة» في آخر قائمة خدمات كل حي
+for slug in pages:
+    f = f"areas/{slug}/index.html"; s = rd(f)
+    if "/services/apartment-moving/" in s:
+        continue
+    h = s.find("<h2>خدمات نقل العفش والأثاث في حي")
+    if h == -1:
+        continue
+    e = s.find("</ul>", h)
+    nl = "\r\n" if "\r\n" in s else "\n"
+    line_start = s.rfind("\n", h, e) + 1
+    ind = s[line_start:e]
+    li = '  <li><a href="/services/apartment-moving/">نقل شقق بجدة</a> من الاستوديو إلى الشقة العائلية.</li>' + nl + ind
+    s = s[:e] + li + s[e:]
+    wr(f, s); changed += 1
+
 # 4) الرئيسية: حذف الأسماء المكررة بلا رابط داخل قوائم الأحياء
 f = "index.html"
 s = o = rd(f)
